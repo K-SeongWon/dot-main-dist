@@ -1,0 +1,17 @@
+{
+  "format": "dot.publisher-distribution",
+  "schemaVersion": 1,
+  "id": "dot-test",
+  "name": "도트 메인",
+  "servers": [
+    "dot-test"
+  ],
+  "storage": {
+    "kind": "github",
+    "owner": "K-SeongWon",
+    "repo": "dot-main-dist",
+    "branch": "main",
+    "release": "dot-files"
+  },
+  "publishDir": "C:\\Users\\kimsw\\AppData\\Roaming\\Doteuu\\Dot Publisher\\data\\projects\\dot-test\\publish"
+}

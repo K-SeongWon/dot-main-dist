@@ -1,0 +1,104 @@
+{
+  "format": "dot.distribution",
+  "schemaVersion": 1,
+  "id": "dot-test",
+  "name": "도트 메인",
+  "servers": [
+    {
+      "id": "dot-test",
+      "name": "공사중",
+      "edition": "java",
+      "address": {
+        "host": "play.doteuu.com",
+        "port": 19132
+      },
+      "bedrock": {
+        "address": {
+          "host": "play.doteuu.com",
+          "port": 19133
+        }
+      },
+      "channels": [
+        {
+          "id": "stable",
+          "name": "안정",
+          "manifest": {
+            "url": "client-e20dd266b09751972afbfe02f432ff9830c104acce3fb0dd5d7f614affcbae6e.json",
+            "size": 2649,
+            "hashes": {
+              "sha256": "e20dd266b09751972afbfe02f432ff9830c104acce3fb0dd5d7f614affcbae6e"
+            }
+          },
+          "targets": [
+            {
+              "id": "proxy",
+              "name": "프록시",
+              "role": "proxy",
+              "serverManifest": {
+                "url": "server-3170257b9053a23162d9aed2a2f45171eecd46393e1104a4e5829535728d059c.json",
+                "size": 1131,
+                "hashes": {
+                  "sha256": "3170257b9053a23162d9aed2a2f45171eecd46393e1104a4e5829535728d059c"
+                }
+              }
+            },
+            {
+              "id": "lobby",
+              "name": "로비",
+              "role": "backend",
+              "serverManifest": {
+                "url": "server-ed410acdd07375f376958ec7ca9423a2681fb570eafb79281a52fd7a18c9e02f.json",
+                "size": 1850,
+                "hashes": {
+                  "sha256": "ed410acdd07375f376958ec7ca9423a2681fb570eafb79281a52fd7a18c9e02f"
+                }
+              }
+            },
+            {
+              "id": "life",
+              "name": "생활",
+              "role": "backend",
+              "serverManifest": {
+                "url": "server-98dc7921e47eeca5f09fda821d966e9f23f7f659cea54a216a7102e2fd978f36.json",
+                "size": 1849,
+                "hashes": {
+                  "sha256": "98dc7921e47eeca5f09fda821d966e9f23f7f659cea54a216a7102e2fd978f36"
+                }
+              }
+            },
+            {
+              "id": "wild",
+              "name": "야생",
+              "role": "backend",
+              "serverManifest": {
+                "url": "server-bdd150046a3be0daf9123f7c402b1e31d6e3d41adee57ebea5b0ac2d7e5d6f80.json",
+                "size": 1849,
+                "hashes": {
+                  "sha256": "bdd150046a3be0daf9123f7c402b1e31d6e3d41adee57ebea5b0ac2d7e5d6f80"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "defaultChannel": "stable",
+      "description": "필요한 건 캐고, 없는 건 사고, 원하는 대로 짓고",
+      "icon": {
+        "url": "https://i.imgur.com/BlBhQ6G.png"
+      },
+      "banners": [
+        {
+          "url": "https://i.imgur.com/7twOzfo.png"
+        },
+        {
+          "url": "https://i.imgur.com/gFDY55V.png"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-11-29T14:54:14Z",
+  "generator": {
+    "name": "Dot Publisher",
+    "version": "0.1.0"
+  }
+}
