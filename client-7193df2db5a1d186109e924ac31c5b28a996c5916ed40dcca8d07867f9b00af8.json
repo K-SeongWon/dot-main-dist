@@ -1,0 +1,286 @@
+{
+  "format": "dot.client-manifest",
+  "schemaVersion": 1,
+  "id": "dot-test",
+  "name": "공사중",
+  "version": "1.0",
+  "generator": {
+    "name": "Dot Publisher",
+    "version": "0.1.0"
+  },
+  "minecraft": {
+    "edition": "java",
+    "version": "26.3"
+  },
+  "loader": {
+    "type": "fabric",
+    "version": "0.20.1"
+  },
+  "managedDirectories": [
+    "mods"
+  ],
+  "optionalGroups": [
+    {
+      "id": "shaders",
+      "name": "쉐이더",
+      "default": false,
+      "description": "사양이 높은 PC에서만 켜세요."
+    }
+  ],
+  "files": [
+    {
+      "path": "mods/fabric-api-0.166.2+26.3.jar",
+      "size": 1797523,
+      "hashes": {
+        "sha512": "fb686a9fa923248328107a12498229d6951e316257f18b7d0e4cbd6885ba447ed50a44076a8a5ba47cfe2043b329db3587ab000aeab1face26b2587a5d4ba6b5",
+        "sha1": "65636253571429971f25f5619692e6c1a6362028"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Zns5SSRA/fabric-api-0.166.2%2B26.3.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "P7dR8mSH",
+        "versionId": "Zns5SSRA"
+      },
+      "meta": {
+        "name": "Fabric API",
+        "version": "0.166.2+26.3",
+        "url": "https://modrinth.com/mod/fabric-api"
+      }
+    },
+    {
+      "path": "mods/voicechat-fabric-2.6.27+26.3.jar",
+      "size": 5611159,
+      "hashes": {
+        "sha512": "f2de66761c0f249bb0f9a4b348f98b97ab4e89d3ed3fd37638420364b7431b757933aa08c0cc3e7ba3dd85a602d6c2de313c2309fc587e93cabf31fc5f6df27e",
+        "sha1": "23442735927fe3839650196c0656eb82b0322d87"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/x9jLR94Q/voicechat-fabric-2.6.27%2B26.3.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "9eGKb6K1",
+        "versionId": "x9jLR94Q"
+      },
+      "meta": {
+        "name": "Simple Voice Chat",
+        "version": "fabric-2.6.27+26.3",
+        "url": "https://modrinth.com/mod/simple-voice-chat"
+      }
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.zip",
+      "size": 567387,
+      "hashes": {
+        "sha512": "edced01fb330af215ac73b8d9d31011565089f971f87145b87f413f40ee2128b48970aed26f8e5e879899647ec847b3eefca64bfc013aabbcf25275a207f663d",
+        "sha1": "ce5f303920c12f858c6b4c27a521fe7a1ba70aea"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "HVnmMxH1",
+        "versionId": "RKfUB9VC"
+      },
+      "meta": {
+        "name": "Complementary Shaders - Reimagined",
+        "version": "r5.10",
+        "url": "https://modrinth.com/shader/complementary-reimagined"
+      },
+      "group": "shaders"
+    },
+    {
+      "path": "mods/iris-fabric-1.11.7+mc26.3.jar",
+      "size": 2850938,
+      "hashes": {
+        "sha512": "d8d3312f77fc52a48e4a6cd836fda33669bdebcb4de0b8c0d30adc808b287330a533e0baef355cc1ce6336a26851d9775369a802a4666b7b7a6266af20088f42",
+        "sha1": "fa03640ba1e4ef2f7ae3619c6373a06e46d0ba2c"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/vTN4NRGW/iris-fabric-1.11.7%2Bmc26.3.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "YL57xq9U",
+        "versionId": "vTN4NRGW"
+      },
+      "meta": {
+        "name": "Iris Shaders",
+        "version": "1.11.7+26.3-fabric",
+        "url": "https://modrinth.com/mod/iris"
+      }
+    },
+    {
+      "path": "mods/entityculling-fabric-1.12.2-mc26.3.jar",
+      "size": 1522839,
+      "hashes": {
+        "sha512": "501bd756285ebbd887a63d57c4680da5d7b21877b07928ed6cbd33c354ecb7a288f1d62d60d83e6b7ffb22406ee3b1b53ec874a05f0daba790392fbf0a5c7d0c",
+        "sha1": "56c3a85e1e665526861a701e6fcd0d65e922dd11"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/42iHT1ru/entityculling-fabric-1.12.2-mc26.3.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "NNAgCjsB",
+        "versionId": "42iHT1ru"
+      },
+      "meta": {
+        "name": "Entity Culling",
+        "version": "1.12.2",
+        "url": "https://modrinth.com/mod/entityculling"
+      }
+    },
+    {
+      "path": "mods/cloth-config-fabric-26.3.161.jar",
+      "size": 1135028,
+      "hashes": {
+        "sha512": "6c258fd152cc37d54d08e39a28bcf1e0bf663079f5c49dcd38d4065d9ec74b902de0c65f2bcea0525ed35e4a25da76b0f4c5e88255799e3abca3426d838f86d5",
+        "sha1": "60a093c15cd1a4c9791648445f06cf1af5c6b35a"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/x10ElkQ0/cloth-config-fabric-26.3.161.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "9s6osm5g",
+        "versionId": "x10ElkQ0"
+      },
+      "meta": {
+        "name": "Cloth Config API",
+        "version": "26.3.161+fabric",
+        "url": "https://modrinth.com/mod/cloth-config"
+      }
+    },
+    {
+      "path": "mods/ferritecore-9.0.0-fabric.jar",
+      "size": 72677,
+      "hashes": {
+        "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
+        "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "uXXizFIs",
+        "versionId": "d5ddUdiB"
+      },
+      "meta": {
+        "name": "FerriteCore",
+        "version": "9.0.0-fabric",
+        "url": "https://modrinth.com/mod/ferrite-core"
+      }
+    },
+    {
+      "path": "mods/ImmediatelyFast-Fabric-1.17.1+26.3.jar",
+      "size": 99586,
+      "hashes": {
+        "sha512": "8e139589fd995bce3d485a34d92a07243964212f7ed2e4fc2f6de5b9a74d0f59b03252e7ce40c64e006cf3e21bed5de27b830d33ef048b286e041f6178ad8428",
+        "sha1": "f565bbeb201f2305e81761429d3f1f47e1c3a321"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/3MP9UR23/ImmediatelyFast-Fabric-1.17.1%2B26.3.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "5ZwdcRci",
+        "versionId": "3MP9UR23"
+      },
+      "meta": {
+        "name": "ImmediatelyFast",
+        "version": "1.17.1+26.3-fabric",
+        "url": "https://modrinth.com/mod/immediatelyfast"
+      }
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
+      "size": 1125377,
+      "hashes": {
+        "sha512": "f3957028dd31cae78f08aee3e768f61bd12c4c8423257d357bc3c1a2172047c769d37901f99775c7ffff1e5ee794025dc72738b2869cab06f1c2811841d68b24",
+        "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "1eAoo2KR",
+        "versionId": "s9SjoFu1"
+      },
+      "meta": {
+        "name": "YetAnotherConfigLib (YACL)",
+        "version": "3.9.7+26.3-fabric",
+        "url": "https://modrinth.com/mod/yacl"
+      }
+    },
+    {
+      "path": "mods/appleskin-fabric-mc26.3-3.0.10.jar",
+      "size": 180194,
+      "hashes": {
+        "sha512": "17d257af419b7530aa8617c2e8c0e4bbfabcf888f26655790e0188e7957e0bcd931f85f9a4c69fd27e889dee5082cf7b2b8741a14a6ed4425e9ef4bfe13a8b8c",
+        "sha1": "3d19e40c5f97186857db98e622c01c2cd0030497"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/PHjDtQay/appleskin-fabric-mc26.3-3.0.10.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "EsAfCjCV",
+        "versionId": "PHjDtQay"
+      },
+      "meta": {
+        "name": "AppleSkin",
+        "version": "3.0.10+mc26.3",
+        "url": "https://modrinth.com/mod/appleskin"
+      }
+    },
+    {
+      "path": "mods/sodium-fabric-0.9.2+mc26.3.jar",
+      "size": 1908068,
+      "hashes": {
+        "sha512": "f3f260f204b8ce5e8777c2c73f537956755ec61f3817b0b78b5e5568e8aa40f14891f146475075109747665c7c88a45ca0ca9a8df3c68d79c58ecdaa8d8c4b93",
+        "sha1": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/bAZQdGpg/sodium-fabric-0.9.2%2Bmc26.3.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "AANobbMI",
+        "versionId": "bAZQdGpg"
+      },
+      "meta": {
+        "name": "Sodium",
+        "version": "mc26.3-0.9.2-fabric",
+        "url": "https://modrinth.com/mod/sodium"
+      }
+    }
+  ]
+}

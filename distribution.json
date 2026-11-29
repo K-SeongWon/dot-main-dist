@@ -23,10 +23,10 @@
           "id": "stable",
           "name": "안정",
           "manifest": {
-            "url": "client-d22a67b99d03e172c7d4ff99321187b081abc99007f8d8845b6538377f7c48bf.json",
+            "url": "client-7193df2db5a1d186109e924ac31c5b28a996c5916ed40dcca8d07867f9b00af8.json",
             "size": 8985,
             "hashes": {
-              "sha256": "d22a67b99d03e172c7d4ff99321187b081abc99007f8d8845b6538377f7c48bf"
+              "sha256": "7193df2db5a1d186109e924ac31c5b28a996c5916ed40dcca8d07867f9b00af8"
             }
           },
           "targets": [
@@ -96,7 +96,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-29T15:16:29Z",
+  "updatedAt": "2026-11-29T15:19:00Z",
   "generator": {
     "name": "Dot Publisher",
     "version": "0.1.0"
