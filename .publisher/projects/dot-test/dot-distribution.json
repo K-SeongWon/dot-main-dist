@@ -13,5 +13,5 @@
     "branch": "main",
     "release": "dot-files"
   },
-  "publishDir": "C:\\Users\\kimsw\\AppData\\Roaming\\Doteuu\\Dot Publisher\\data\\projects\\dot-test\\publish"
+  "publishDir": "publish"
 }

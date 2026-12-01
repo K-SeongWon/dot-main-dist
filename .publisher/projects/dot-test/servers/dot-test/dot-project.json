@@ -93,7 +93,11 @@
             "filename": "fabric-api-0.166.2+26.3.jar",
             "size": 1797523,
             "sha512": "fb686a9fa923248328107a12498229d6951e316257f18b7d0e4cbd6885ba447ed50a44076a8a5ba47cfe2043b329db3587ab000aeab1face26b2587a5d4ba6b5",
-            "sha1": "65636253571429971f25f5619692e6c1a6362028"
+            "sha1": "65636253571429971f25f5619692e6c1a6362028",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release"
           }
         }
       ]
@@ -111,56 +115,80 @@
       "placements": [
         {
           "target": "lobby",
-          "path": "plugins/veinminer-paper-2.14.0.jar",
+          "path": "plugins/veinminer-paper-2.14.1.jar",
           "file": {
-            "versionId": "UQv4T001",
-            "versionNumber": "2.14.0",
+            "versionId": "br3NnBxO",
+            "versionNumber": "2.14.1",
             "loaders": [
               "folia",
               "paper",
               "purpur"
             ],
-            "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/UQv4T001/veinminer-paper-2.14.0.jar",
-            "filename": "veinminer-paper-2.14.0.jar",
-            "size": 960259,
-            "sha512": "e5fedd236cf50821929e495c0dad6e36e85567496f26866aaa48da4576a0c63a48506aa87d26d430982bb16186171a6845d4404ed2d82c2e835aa8b3e37ca027",
-            "sha1": "ca43e22846772d98edd027fcd225575749614f6d"
+            "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/br3NnBxO/veinminer-paper-2.14.1.jar",
+            "filename": "veinminer-paper-2.14.1.jar",
+            "size": 1320121,
+            "sha512": "c980dc8880548ceb50c5b60466b26d7a0647d56d5c2a208c49ab67b315a772dffb86de9adbe97eaeaaa594718c630c0e4096a3179863911c3f1872af422857b3",
+            "sha1": "c063305b13c11ddcded8808cafc9910dbb8dc209",
+            "gameVersions": [
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
           }
         },
         {
           "target": "life",
-          "path": "plugins/veinminer-paper-2.14.0.jar",
+          "path": "plugins/veinminer-paper-2.14.1.jar",
           "file": {
-            "versionId": "UQv4T001",
-            "versionNumber": "2.14.0",
+            "versionId": "br3NnBxO",
+            "versionNumber": "2.14.1",
             "loaders": [
               "folia",
               "paper",
               "purpur"
             ],
-            "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/UQv4T001/veinminer-paper-2.14.0.jar",
-            "filename": "veinminer-paper-2.14.0.jar",
-            "size": 960259,
-            "sha512": "e5fedd236cf50821929e495c0dad6e36e85567496f26866aaa48da4576a0c63a48506aa87d26d430982bb16186171a6845d4404ed2d82c2e835aa8b3e37ca027",
-            "sha1": "ca43e22846772d98edd027fcd225575749614f6d"
+            "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/br3NnBxO/veinminer-paper-2.14.1.jar",
+            "filename": "veinminer-paper-2.14.1.jar",
+            "size": 1320121,
+            "sha512": "c980dc8880548ceb50c5b60466b26d7a0647d56d5c2a208c49ab67b315a772dffb86de9adbe97eaeaaa594718c630c0e4096a3179863911c3f1872af422857b3",
+            "sha1": "c063305b13c11ddcded8808cafc9910dbb8dc209",
+            "gameVersions": [
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
           }
         },
         {
           "target": "wild",
-          "path": "plugins/veinminer-paper-2.14.0.jar",
+          "path": "plugins/veinminer-paper-2.14.1.jar",
           "file": {
-            "versionId": "UQv4T001",
-            "versionNumber": "2.14.0",
+            "versionId": "br3NnBxO",
+            "versionNumber": "2.14.1",
             "loaders": [
               "folia",
               "paper",
               "purpur"
             ],
-            "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/UQv4T001/veinminer-paper-2.14.0.jar",
-            "filename": "veinminer-paper-2.14.0.jar",
-            "size": 960259,
-            "sha512": "e5fedd236cf50821929e495c0dad6e36e85567496f26866aaa48da4576a0c63a48506aa87d26d430982bb16186171a6845d4404ed2d82c2e835aa8b3e37ca027",
-            "sha1": "ca43e22846772d98edd027fcd225575749614f6d"
+            "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/br3NnBxO/veinminer-paper-2.14.1.jar",
+            "filename": "veinminer-paper-2.14.1.jar",
+            "size": 1320121,
+            "sha512": "c980dc8880548ceb50c5b60466b26d7a0647d56d5c2a208c49ab67b315a772dffb86de9adbe97eaeaaa594718c630c0e4096a3179863911c3f1872af422857b3",
+            "sha1": "c063305b13c11ddcded8808cafc9910dbb8dc209",
+            "gameVersions": [
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
           }
         }
       ],
@@ -192,7 +220,41 @@
             "filename": "voicechat-fabric-2.6.27+26.3.jar",
             "size": 5611159,
             "sha512": "f2de66761c0f249bb0f9a4b348f98b97ab4e89d3ed3fd37638420364b7431b757933aa08c0cc3e7ba3dd85a602d6c2de313c2309fc587e93cabf31fc5f6df27e",
-            "sha1": "23442735927fe3839650196c0656eb82b0322d87"
+            "sha1": "23442735927fe3839650196c0656eb82b0322d87",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "beta",
+            "dependencies": [
+              {
+                "projectId": "qyVF9oeo",
+                "kind": "optional"
+              },
+              {
+                "projectId": "SRlzjEBS",
+                "kind": "optional"
+              },
+              {
+                "projectId": "9s6osm5g",
+                "kind": "optional"
+              },
+              {
+                "projectId": "UL4bJFDY",
+                "kind": "optional"
+              },
+              {
+                "projectId": "YlKdE5VK",
+                "kind": "optional"
+              },
+              {
+                "projectId": "mOgUt4GM",
+                "kind": "optional"
+              },
+              {
+                "projectId": "Vebnzrzj",
+                "kind": "optional"
+              }
+            ]
           }
         },
         {
@@ -208,7 +270,54 @@
             "filename": "voicechat-velocity-2.6.26.jar",
             "size": 106297,
             "sha512": "2cea2bbee82d287a895ab925ed9f68c53b7c2c4f980612e5ddaafa88a582572f15039f65bb075425732af64af7e977991829fa6fac3f5f30485b5d6eee8afdeb",
-            "sha1": "ed73c2f1c006f78ce1616dd7cd6c01e0f4f1b9e1"
+            "sha1": "ed73c2f1c006f78ce1616dd7cd6c01e0f4f1b9e1",
+            "gameVersions": [
+              "1.12",
+              "1.12.1",
+              "1.12.2",
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "1.8.8",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "alpha"
           }
         },
         {
@@ -228,7 +337,54 @@
             "filename": "voicechat-bukkit-2.6.25.jar",
             "size": 939410,
             "sha512": "2d756e38825428e5bcb00b4dd87773bff6d07ffb4c54d33b9f34de46bf517cc1951ffa0ef3732611753f9b1f9e17add3bec1cec5c113a4e903a0fbd10be2fcd6",
-            "sha1": "7e1113545d931e5a188a21d0ef806371f13813ea"
+            "sha1": "7e1113545d931e5a188a21d0ef806371f13813ea",
+            "gameVersions": [
+              "1.12",
+              "1.12.1",
+              "1.12.2",
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "1.8.8",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
           }
         },
         {
@@ -248,7 +404,54 @@
             "filename": "voicechat-bukkit-2.6.25.jar",
             "size": 939410,
             "sha512": "2d756e38825428e5bcb00b4dd87773bff6d07ffb4c54d33b9f34de46bf517cc1951ffa0ef3732611753f9b1f9e17add3bec1cec5c113a4e903a0fbd10be2fcd6",
-            "sha1": "7e1113545d931e5a188a21d0ef806371f13813ea"
+            "sha1": "7e1113545d931e5a188a21d0ef806371f13813ea",
+            "gameVersions": [
+              "1.12",
+              "1.12.1",
+              "1.12.2",
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "1.8.8",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
           }
         },
         {
@@ -268,7 +471,54 @@
             "filename": "voicechat-bukkit-2.6.25.jar",
             "size": 939410,
             "sha512": "2d756e38825428e5bcb00b4dd87773bff6d07ffb4c54d33b9f34de46bf517cc1951ffa0ef3732611753f9b1f9e17add3bec1cec5c113a4e903a0fbd10be2fcd6",
-            "sha1": "7e1113545d931e5a188a21d0ef806371f13813ea"
+            "sha1": "7e1113545d931e5a188a21d0ef806371f13813ea",
+            "gameVersions": [
+              "1.12",
+              "1.12.1",
+              "1.12.2",
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "1.8.8",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
           }
         }
       ],
@@ -304,7 +554,86 @@
             "filename": "ComplementaryReimagined_r5.10.zip",
             "size": 567387,
             "sha512": "edced01fb330af215ac73b8d9d31011565089f971f87145b87f413f40ee2128b48970aed26f8e5e879899647ec847b3eefca64bfc013aabbcf25275a207f663d",
-            "sha1": "ce5f303920c12f858c6b4c27a521fe7a1ba70aea"
+            "sha1": "ce5f303920c12f858c6b4c27a521fe7a1ba70aea",
+            "gameVersions": [
+              "26.3",
+              "26.2",
+              "26.1.2",
+              "26.1.1",
+              "26.1",
+              "1.21.11",
+              "1.21.10",
+              "1.21.9",
+              "1.21.8",
+              "1.21.7",
+              "1.21.6",
+              "1.21.5",
+              "1.21.4",
+              "1.21.3",
+              "1.21.2",
+              "1.21.1",
+              "1.21",
+              "1.20.6",
+              "1.20.5",
+              "1.20.4",
+              "1.20.3",
+              "1.20.2",
+              "1.20.1",
+              "1.20",
+              "1.19.4",
+              "1.19.3",
+              "1.19.2",
+              "1.19.1",
+              "1.19",
+              "1.18.2",
+              "1.18.1",
+              "1.18",
+              "1.17.1",
+              "1.17",
+              "1.16.5",
+              "1.16.4",
+              "1.16.3",
+              "1.16.2",
+              "1.16.1",
+              "1.16",
+              "1.15.2",
+              "1.15.1",
+              "1.15",
+              "1.14.4",
+              "1.14.3",
+              "1.14.2",
+              "1.14.1",
+              "1.14",
+              "1.13.2",
+              "1.13.1",
+              "1.13",
+              "1.12.2",
+              "1.12.1",
+              "1.12",
+              "1.11.2",
+              "1.11.1",
+              "1.11",
+              "1.10.2",
+              "1.10.1",
+              "1.10",
+              "1.9.4",
+              "1.9.3",
+              "1.9.2",
+              "1.9.1",
+              "1.9",
+              "1.8.9",
+              "1.8.8",
+              "1.8.7",
+              "1.8.6",
+              "1.8.5",
+              "1.8.4",
+              "1.8.3",
+              "1.8.2",
+              "1.8.1",
+              "1.8",
+              "1.7.10"
+            ],
+            "versionType": "release"
           }
         }
       ],
@@ -336,7 +665,18 @@
             "filename": "iris-fabric-1.11.7+mc26.3.jar",
             "size": 2850938,
             "sha512": "d8d3312f77fc52a48e4a6cd836fda33669bdebcb4de0b8c0d30adc808b287330a533e0baef355cc1ce6336a26851d9775369a802a4666b7b7a6266af20088f42",
-            "sha1": "fa03640ba1e4ef2f7ae3619c6373a06e46d0ba2c"
+            "sha1": "fa03640ba1e4ef2f7ae3619c6373a06e46d0ba2c",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release",
+            "dependencies": [
+              {
+                "projectId": "AANobbMI",
+                "versionId": "bAZQdGpg",
+                "kind": "required"
+              }
+            ]
           }
         }
       ]
@@ -365,7 +705,17 @@
             "filename": "entityculling-fabric-1.12.2-mc26.3.jar",
             "size": 1522839,
             "sha512": "501bd756285ebbd887a63d57c4680da5d7b21877b07928ed6cbd33c354ecb7a288f1d62d60d83e6b7ffb22406ee3b1b53ec874a05f0daba790392fbf0a5c7d0c",
-            "sha1": "56c3a85e1e665526861a701e6fcd0d65e922dd11"
+            "sha1": "56c3a85e1e665526861a701e6fcd0d65e922dd11",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release",
+            "dependencies": [
+              {
+                "projectId": "P7dR8mSH",
+                "kind": "required"
+              }
+            ]
           }
         }
       ]
@@ -394,7 +744,11 @@
             "filename": "cloth-config-fabric-26.3.161.jar",
             "size": 1135028,
             "sha512": "6c258fd152cc37d54d08e39a28bcf1e0bf663079f5c49dcd38d4065d9ec74b902de0c65f2bcea0525ed35e4a25da76b0f4c5e88255799e3abca3426d838f86d5",
-            "sha1": "60a093c15cd1a4c9791648445f06cf1af5c6b35a"
+            "sha1": "60a093c15cd1a4c9791648445f06cf1af5c6b35a",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release"
           }
         }
       ]
@@ -423,7 +777,15 @@
             "filename": "ferritecore-9.0.0-fabric.jar",
             "size": 72677,
             "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
-            "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc"
+            "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc",
+            "gameVersions": [
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
           }
         }
       ],
@@ -456,7 +818,11 @@
             "filename": "ImmediatelyFast-Fabric-1.17.1+26.3.jar",
             "size": 99586,
             "sha512": "8e139589fd995bce3d485a34d92a07243964212f7ed2e4fc2f6de5b9a74d0f59b03252e7ce40c64e006cf3e21bed5de27b830d33ef048b286e041f6178ad8428",
-            "sha1": "f565bbeb201f2305e81761429d3f1f47e1c3a321"
+            "sha1": "f565bbeb201f2305e81761429d3f1f47e1c3a321",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release"
           }
         }
       ]
@@ -485,7 +851,17 @@
             "filename": "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
             "size": 1125377,
             "sha512": "f3957028dd31cae78f08aee3e768f61bd12c4c8423257d357bc3c1a2172047c769d37901f99775c7ffff1e5ee794025dc72738b2869cab06f1c2811841d68b24",
-            "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d"
+            "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release",
+            "dependencies": [
+              {
+                "projectId": "P7dR8mSH",
+                "kind": "required"
+              }
+            ]
           }
         }
       ],
@@ -517,7 +893,17 @@
             "filename": "appleskin-fabric-mc26.3-3.0.10.jar",
             "size": 180194,
             "sha512": "17d257af419b7530aa8617c2e8c0e4bbfabcf888f26655790e0188e7957e0bcd931f85f9a4c69fd27e889dee5082cf7b2b8741a14a6ed4425e9ef4bfe13a8b8c",
-            "sha1": "3d19e40c5f97186857db98e622c01c2cd0030497"
+            "sha1": "3d19e40c5f97186857db98e622c01c2cd0030497",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release",
+            "dependencies": [
+              {
+                "projectId": "P7dR8mSH",
+                "kind": "required"
+              }
+            ]
           }
         }
       ]
@@ -546,9 +932,1164 @@
             "filename": "sodium-fabric-0.9.2+mc26.3.jar",
             "size": 1908068,
             "sha512": "f3f260f204b8ce5e8777c2c73f537956755ec61f3817b0b78b5e5568e8aa40f14891f146475075109747665c7c88a45ca0ca9a8df3c68d79c58ecdaa8d8c4b93",
-            "sha1": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283"
+            "sha1": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release"
           }
         }
+      ]
+    },
+    {
+      "id": "modrinth:Vebnzrzj",
+      "name": "LuckPerms",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "Vebnzrzj",
+        "slug": "luckperms",
+        "projectType": "mod",
+        "license": "MIT"
+      },
+      "placements": [
+        {
+          "target": "proxy",
+          "path": "plugins/LuckPerms-Velocity-5.5.71.jar",
+          "file": {
+            "versionId": "tamnmXad",
+            "versionNumber": "v5.5.71-velocity",
+            "loaders": [
+              "velocity"
+            ],
+            "url": "https://cdn.modrinth.com/data/Vebnzrzj/versions/tamnmXad/LuckPerms-Velocity-5.5.71.jar",
+            "filename": "LuckPerms-Velocity-5.5.71.jar",
+            "size": 1512294,
+            "sha512": "a619da8804727bed7b2b2ee5383974329a3c09181a67745484fdffd0f4b6c5b13c44aa88e0d2b30d13f3068d9b0f3e26863abba9855f80a7eb5f9455ca6c40d4",
+            "sha1": "6e797ac9fc72b74870b6744a97ea1c2337cbb68a",
+            "gameVersions": [
+              "1.10",
+              "1.10.1",
+              "1.10.2",
+              "1.11",
+              "1.11.1",
+              "1.11.2",
+              "1.12",
+              "1.12.1",
+              "1.12.2",
+              "1.13",
+              "1.13.1",
+              "1.13.2",
+              "1.14",
+              "1.14.1",
+              "1.14.2",
+              "1.14.3",
+              "1.14.4",
+              "1.15",
+              "1.15.1",
+              "1.15.2",
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "1.8.9",
+              "1.9",
+              "1.9.1",
+              "1.9.2",
+              "1.9.3",
+              "1.9.4",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "lobby",
+          "path": "plugins/LuckPerms-Bukkit-5.5.71.jar",
+          "file": {
+            "versionId": "b0mk8uS6",
+            "versionNumber": "v5.5.71-bukkit",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/Vebnzrzj/versions/b0mk8uS6/LuckPerms-Bukkit-5.5.71.jar",
+            "filename": "LuckPerms-Bukkit-5.5.71.jar",
+            "size": 1501521,
+            "sha512": "188a91f0a543d23bfda32385fca6db63d61e49c8a422bd452a260bd9cbc6a7d7fe45071199e9fca8f3ce43c2b41ee84fd315bd15464577028ff3951a7d4fab27",
+            "sha1": "fc8bb9919fa77c670b7ed5c284bcb66770ea71fc",
+            "gameVersions": [
+              "1.10",
+              "1.10.1",
+              "1.10.2",
+              "1.11",
+              "1.11.1",
+              "1.11.2",
+              "1.12",
+              "1.12.1",
+              "1.12.2",
+              "1.13",
+              "1.13.1",
+              "1.13.2",
+              "1.14",
+              "1.14.1",
+              "1.14.2",
+              "1.14.3",
+              "1.14.4",
+              "1.15",
+              "1.15.1",
+              "1.15.2",
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "1.8.9",
+              "1.9",
+              "1.9.1",
+              "1.9.2",
+              "1.9.3",
+              "1.9.4",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/LuckPerms-Bukkit-5.5.71.jar",
+          "file": {
+            "versionId": "b0mk8uS6",
+            "versionNumber": "v5.5.71-bukkit",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/Vebnzrzj/versions/b0mk8uS6/LuckPerms-Bukkit-5.5.71.jar",
+            "filename": "LuckPerms-Bukkit-5.5.71.jar",
+            "size": 1501521,
+            "sha512": "188a91f0a543d23bfda32385fca6db63d61e49c8a422bd452a260bd9cbc6a7d7fe45071199e9fca8f3ce43c2b41ee84fd315bd15464577028ff3951a7d4fab27",
+            "sha1": "fc8bb9919fa77c670b7ed5c284bcb66770ea71fc",
+            "gameVersions": [
+              "1.10",
+              "1.10.1",
+              "1.10.2",
+              "1.11",
+              "1.11.1",
+              "1.11.2",
+              "1.12",
+              "1.12.1",
+              "1.12.2",
+              "1.13",
+              "1.13.1",
+              "1.13.2",
+              "1.14",
+              "1.14.1",
+              "1.14.2",
+              "1.14.3",
+              "1.14.4",
+              "1.15",
+              "1.15.1",
+              "1.15.2",
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "1.8.9",
+              "1.9",
+              "1.9.1",
+              "1.9.2",
+              "1.9.3",
+              "1.9.4",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/LuckPerms-Bukkit-5.5.71.jar",
+          "file": {
+            "versionId": "b0mk8uS6",
+            "versionNumber": "v5.5.71-bukkit",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/Vebnzrzj/versions/b0mk8uS6/LuckPerms-Bukkit-5.5.71.jar",
+            "filename": "LuckPerms-Bukkit-5.5.71.jar",
+            "size": 1501521,
+            "sha512": "188a91f0a543d23bfda32385fca6db63d61e49c8a422bd452a260bd9cbc6a7d7fe45071199e9fca8f3ce43c2b41ee84fd315bd15464577028ff3951a7d4fab27",
+            "sha1": "fc8bb9919fa77c670b7ed5c284bcb66770ea71fc",
+            "gameVersions": [
+              "1.10",
+              "1.10.1",
+              "1.10.2",
+              "1.11",
+              "1.11.1",
+              "1.11.2",
+              "1.12",
+              "1.12.1",
+              "1.12.2",
+              "1.13",
+              "1.13.1",
+              "1.13.2",
+              "1.14",
+              "1.14.1",
+              "1.14.2",
+              "1.14.3",
+              "1.14.4",
+              "1.15",
+              "1.15.1",
+              "1.15.2",
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "1.8.9",
+              "1.9",
+              "1.9.1",
+              "1.9.2",
+              "1.9.3",
+              "1.9.4",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요."
+      ]
+    },
+    {
+      "id": "modrinth:NLuc7Jjh",
+      "name": "MythicMobs",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "NLuc7Jjh",
+        "slug": "mythicmobs",
+        "projectType": "mod",
+        "license": "LicenseRef-All-Rights-Reserved"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/MythicMobs-5.14.0.jar",
+          "file": {
+            "versionId": "ionz4v5c",
+            "versionNumber": "5.14.0",
+            "loaders": [
+              "folia",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/NLuc7Jjh/versions/ionz4v5c/MythicMobs-5.14.0.jar",
+            "filename": "MythicMobs-5.14.0.jar",
+            "size": 21836163,
+            "sha512": "34f17aedf998bde81145bcb8698b1fb5ba0a25b3e0909962376c29883fe3ed1c185671c2ae5f6944f2aa43f1916e7445a0a8a2b3cf1ba1d8704e292082d82ce9",
+            "sha1": "2109b74ae195f242ec018f6085b88f430cfa9fe3",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/MythicMobs-5.14.0.jar",
+          "file": {
+            "versionId": "ionz4v5c",
+            "versionNumber": "5.14.0",
+            "loaders": [
+              "folia",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/NLuc7Jjh/versions/ionz4v5c/MythicMobs-5.14.0.jar",
+            "filename": "MythicMobs-5.14.0.jar",
+            "size": 21836163,
+            "sha512": "34f17aedf998bde81145bcb8698b1fb5ba0a25b3e0909962376c29883fe3ed1c185671c2ae5f6944f2aa43f1916e7445a0a8a2b3cf1ba1d8704e292082d82ce9",
+            "sha1": "2109b74ae195f242ec018f6085b88f430cfa9fe3",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/MythicMobs-5.14.0.jar",
+          "file": {
+            "versionId": "ionz4v5c",
+            "versionNumber": "5.14.0",
+            "loaders": [
+              "folia",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/NLuc7Jjh/versions/ionz4v5c/MythicMobs-5.14.0.jar",
+            "filename": "MythicMobs-5.14.0.jar",
+            "size": 21836163,
+            "sha512": "34f17aedf998bde81145bcb8698b1fb5ba0a25b3e0909962376c29883fe3ed1c185671c2ae5f6944f2aa43f1916e7445a0a8a2b3cf1ba1d8704e292082d82ce9",
+            "sha1": "2109b74ae195f242ec018f6085b88f430cfa9fe3",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요."
+      ]
+    },
+    {
+      "id": "modrinth:kKZkPgJ7",
+      "name": "DeluxeMenus",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "kKZkPgJ7",
+        "slug": "deluxemenus",
+        "projectType": "mod",
+        "license": "MIT"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/DeluxeMenus-1.14.1-Release.jar",
+          "file": {
+            "versionId": "PNKQ6RMs",
+            "versionNumber": "1.14.1-Release",
+            "loaders": [
+              "bukkit",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/kKZkPgJ7/versions/PNKQ6RMs/DeluxeMenus-1.14.1-Release.jar",
+            "filename": "DeluxeMenus-1.14.1-Release.jar",
+            "size": 4075217,
+            "sha512": "c6f01e85ee5b96bba4e65571db133c45fbf157baec4160ecc83eb9f744cbc914e31079bb70cecd9b64fa329564b2e8c842e43c9976a365a54ccc5eb719ff8b65",
+            "sha1": "a7ae9ad69aa47bbeb3e42444d5823a0eca885f16",
+            "gameVersions": [
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/DeluxeMenus-1.14.1-Release.jar",
+          "file": {
+            "versionId": "PNKQ6RMs",
+            "versionNumber": "1.14.1-Release",
+            "loaders": [
+              "bukkit",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/kKZkPgJ7/versions/PNKQ6RMs/DeluxeMenus-1.14.1-Release.jar",
+            "filename": "DeluxeMenus-1.14.1-Release.jar",
+            "size": 4075217,
+            "sha512": "c6f01e85ee5b96bba4e65571db133c45fbf157baec4160ecc83eb9f744cbc914e31079bb70cecd9b64fa329564b2e8c842e43c9976a365a54ccc5eb719ff8b65",
+            "sha1": "a7ae9ad69aa47bbeb3e42444d5823a0eca885f16",
+            "gameVersions": [
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/DeluxeMenus-1.14.1-Release.jar",
+          "file": {
+            "versionId": "PNKQ6RMs",
+            "versionNumber": "1.14.1-Release",
+            "loaders": [
+              "bukkit",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/kKZkPgJ7/versions/PNKQ6RMs/DeluxeMenus-1.14.1-Release.jar",
+            "filename": "DeluxeMenus-1.14.1-Release.jar",
+            "size": 4075217,
+            "sha512": "c6f01e85ee5b96bba4e65571db133c45fbf157baec4160ecc83eb9f744cbc914e31079bb70cecd9b64fa329564b2e8c842e43c9976a365a54ccc5eb719ff8b65",
+            "sha1": "a7ae9ad69aa47bbeb3e42444d5823a0eca885f16",
+            "gameVersions": [
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요."
+      ]
+    },
+    {
+      "id": "modrinth:EeyAn23L",
+      "name": "FancyNpcs",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "EeyAn23L",
+        "slug": "fancynpcs",
+        "projectType": "mod",
+        "license": "MIT"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/FancyNpcs-2.12.1.jar",
+          "file": {
+            "versionId": "LigxTtVw",
+            "versionNumber": "2.12.1",
+            "loaders": [
+              "folia",
+              "paper"
+            ],
+            "url": "https://cdn.modrinth.com/data/EeyAn23L/versions/LigxTtVw/FancyNpcs-2.12.1.jar",
+            "filename": "FancyNpcs-2.12.1.jar",
+            "size": 6754124,
+            "sha512": "a370600889f7c08058fc0a7ead3549382efa6e17d3f95f7224822921e3899260d51ad6fe0fb3fe36fa4f61903698de27d1e4ce9804e9ee716733b55f5251ea07",
+            "sha1": "7b25991164877799301c1fd6d07a0337136c3869",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/FancyNpcs-2.12.1.jar",
+          "file": {
+            "versionId": "LigxTtVw",
+            "versionNumber": "2.12.1",
+            "loaders": [
+              "folia",
+              "paper"
+            ],
+            "url": "https://cdn.modrinth.com/data/EeyAn23L/versions/LigxTtVw/FancyNpcs-2.12.1.jar",
+            "filename": "FancyNpcs-2.12.1.jar",
+            "size": 6754124,
+            "sha512": "a370600889f7c08058fc0a7ead3549382efa6e17d3f95f7224822921e3899260d51ad6fe0fb3fe36fa4f61903698de27d1e4ce9804e9ee716733b55f5251ea07",
+            "sha1": "7b25991164877799301c1fd6d07a0337136c3869",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/FancyNpcs-2.12.1.jar",
+          "file": {
+            "versionId": "LigxTtVw",
+            "versionNumber": "2.12.1",
+            "loaders": [
+              "folia",
+              "paper"
+            ],
+            "url": "https://cdn.modrinth.com/data/EeyAn23L/versions/LigxTtVw/FancyNpcs-2.12.1.jar",
+            "filename": "FancyNpcs-2.12.1.jar",
+            "size": 6754124,
+            "sha512": "a370600889f7c08058fc0a7ead3549382efa6e17d3f95f7224822921e3899260d51ad6fe0fb3fe36fa4f61903698de27d1e4ce9804e9ee716733b55f5251ea07",
+            "sha1": "7b25991164877799301c1fd6d07a0337136c3869",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요."
+      ]
+    },
+    {
+      "id": "modrinth:5QNgOj66",
+      "name": "FancyHolograms",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "5QNgOj66",
+        "slug": "fancyholograms",
+        "projectType": "mod",
+        "license": "MIT"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/FancyHolograms-2.12.0.jar",
+          "file": {
+            "versionId": "dBBdi95S",
+            "versionNumber": "2.12.0",
+            "loaders": [
+              "folia",
+              "paper"
+            ],
+            "url": "https://cdn.modrinth.com/data/5QNgOj66/versions/dBBdi95S/FancyHolograms-2.12.0.jar",
+            "filename": "FancyHolograms-2.12.0.jar",
+            "size": 1219423,
+            "sha512": "93ea248525fa2bf8efcd13456e35833c069a0bea2bdddc1cc6a61b68f00681b91f928443dbe82a974041253a9393eca8203743382063cda56c6fb39259ed4a21",
+            "sha1": "a453a6f0d04f039a63838fc02976a0d63ccba0bf",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/FancyHolograms-2.12.0.jar",
+          "file": {
+            "versionId": "dBBdi95S",
+            "versionNumber": "2.12.0",
+            "loaders": [
+              "folia",
+              "paper"
+            ],
+            "url": "https://cdn.modrinth.com/data/5QNgOj66/versions/dBBdi95S/FancyHolograms-2.12.0.jar",
+            "filename": "FancyHolograms-2.12.0.jar",
+            "size": 1219423,
+            "sha512": "93ea248525fa2bf8efcd13456e35833c069a0bea2bdddc1cc6a61b68f00681b91f928443dbe82a974041253a9393eca8203743382063cda56c6fb39259ed4a21",
+            "sha1": "a453a6f0d04f039a63838fc02976a0d63ccba0bf",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/FancyHolograms-2.12.0.jar",
+          "file": {
+            "versionId": "dBBdi95S",
+            "versionNumber": "2.12.0",
+            "loaders": [
+              "folia",
+              "paper"
+            ],
+            "url": "https://cdn.modrinth.com/data/5QNgOj66/versions/dBBdi95S/FancyHolograms-2.12.0.jar",
+            "filename": "FancyHolograms-2.12.0.jar",
+            "size": 1219423,
+            "sha512": "93ea248525fa2bf8efcd13456e35833c069a0bea2bdddc1cc6a61b68f00681b91f928443dbe82a974041253a9393eca8203743382063cda56c6fb39259ed4a21",
+            "sha1": "a453a6f0d04f039a63838fc02976a0d63ccba0bf",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요."
+      ]
+    },
+    {
+      "id": "modrinth:ksC7oQD4",
+      "name": "ShopGUI",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "ksC7oQD4",
+        "slug": "shopgui_plugin",
+        "projectType": "mod",
+        "license": "LicenseRef-All-Rights-Reserved"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/ShopGUI-1.7-beta.jar",
+          "file": {
+            "versionId": "eRpULyeP",
+            "versionNumber": "1.7-beta",
+            "loaders": [
+              "bukkit",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/ksC7oQD4/versions/eRpULyeP/ShopGUI-1.7-beta.jar",
+            "filename": "ShopGUI-1.7-beta.jar",
+            "size": 12528,
+            "sha512": "39f22a0763b42b705506b8e933d30f572623087f8be28219822d10dd27a8b1070aa35492d422965394c8defc1801173849dc29e40b487fbf44bd0d6bc3e8394b",
+            "sha1": "cc04e27d118615d38c7276024615ebf3defc4174",
+            "gameVersions": [
+              "26.2",
+              "26.3",
+              "26.1.2",
+              "26.1.1",
+              "26.1",
+              "1.21.11",
+              "1.21.10",
+              "1.21.9",
+              "1.21.8",
+              "1.21.7",
+              "1.21.6",
+              "1.21.5",
+              "1.21.4",
+              "1.21.3",
+              "1.21.2",
+              "1.21.1",
+              "1.21",
+              "1.20.6",
+              "1.20.5",
+              "1.20.4",
+              "1.20.3",
+              "1.20.2",
+              "1.20.1",
+              "1.20"
+            ],
+            "versionType": "beta"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/ShopGUI-1.7-beta.jar",
+          "file": {
+            "versionId": "eRpULyeP",
+            "versionNumber": "1.7-beta",
+            "loaders": [
+              "bukkit",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/ksC7oQD4/versions/eRpULyeP/ShopGUI-1.7-beta.jar",
+            "filename": "ShopGUI-1.7-beta.jar",
+            "size": 12528,
+            "sha512": "39f22a0763b42b705506b8e933d30f572623087f8be28219822d10dd27a8b1070aa35492d422965394c8defc1801173849dc29e40b487fbf44bd0d6bc3e8394b",
+            "sha1": "cc04e27d118615d38c7276024615ebf3defc4174",
+            "gameVersions": [
+              "26.2",
+              "26.3",
+              "26.1.2",
+              "26.1.1",
+              "26.1",
+              "1.21.11",
+              "1.21.10",
+              "1.21.9",
+              "1.21.8",
+              "1.21.7",
+              "1.21.6",
+              "1.21.5",
+              "1.21.4",
+              "1.21.3",
+              "1.21.2",
+              "1.21.1",
+              "1.21",
+              "1.20.6",
+              "1.20.5",
+              "1.20.4",
+              "1.20.3",
+              "1.20.2",
+              "1.20.1",
+              "1.20"
+            ],
+            "versionType": "beta"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/ShopGUI-1.7-beta.jar",
+          "file": {
+            "versionId": "eRpULyeP",
+            "versionNumber": "1.7-beta",
+            "loaders": [
+              "bukkit",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/ksC7oQD4/versions/eRpULyeP/ShopGUI-1.7-beta.jar",
+            "filename": "ShopGUI-1.7-beta.jar",
+            "size": 12528,
+            "sha512": "39f22a0763b42b705506b8e933d30f572623087f8be28219822d10dd27a8b1070aa35492d422965394c8defc1801173849dc29e40b487fbf44bd0d6bc3e8394b",
+            "sha1": "cc04e27d118615d38c7276024615ebf3defc4174",
+            "gameVersions": [
+              "26.2",
+              "26.3",
+              "26.1.2",
+              "26.1.1",
+              "26.1",
+              "1.21.11",
+              "1.21.10",
+              "1.21.9",
+              "1.21.8",
+              "1.21.7",
+              "1.21.6",
+              "1.21.5",
+              "1.21.4",
+              "1.21.3",
+              "1.21.2",
+              "1.21.1",
+              "1.21",
+              "1.20.6",
+              "1.20.5",
+              "1.20.4",
+              "1.20.3",
+              "1.20.2",
+              "1.20.1",
+              "1.20"
+            ],
+            "versionType": "beta"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요.",
+        "1.7-beta: 정식(release) 버전이 없어 beta 버전을 골랐어요."
+      ]
+    },
+    {
+      "id": "local:jars/EssentialsX-2.22.0.jar",
+      "name": "Essentials",
+      "source": {
+        "provider": "local",
+        "path": "jars/EssentialsX-2.22.0.jar",
+        "version": "2.22.0",
+        "modId": "plugin:Essentials"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/EssentialsX-2.22.0.jar"
+        },
+        {
+          "target": "life",
+          "path": "plugins/EssentialsX-2.22.0.jar"
+        },
+        {
+          "target": "wild",
+          "path": "plugins/EssentialsX-2.22.0.jar"
+        }
+      ],
+      "notes": [
+        "직접 넣은 파일이에요. 의존성 검사·업데이트 확인에서 빠지고, 게시하면 이 파일을 저장소에 올려요(재배포가 허락된 파일인지 확인하세요)."
+      ]
+    },
+    {
+      "id": "local:jars/EssentialsXChat-2.22.0.jar",
+      "name": "EssentialsChat",
+      "source": {
+        "provider": "local",
+        "path": "jars/EssentialsXChat-2.22.0.jar",
+        "version": "2.22.0",
+        "modId": "plugin:EssentialsChat"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/EssentialsXChat-2.22.0.jar"
+        },
+        {
+          "target": "life",
+          "path": "plugins/EssentialsXChat-2.22.0.jar"
+        },
+        {
+          "target": "wild",
+          "path": "plugins/EssentialsXChat-2.22.0.jar"
+        }
+      ],
+      "notes": [
+        "직접 넣은 파일이에요. 의존성 검사·업데이트 확인에서 빠지고, 게시하면 이 파일을 저장소에 올려요(재배포가 허락된 파일인지 확인하세요)."
+      ]
+    },
+    {
+      "id": "local:jars/EssentialsXSpawn-2.22.0.jar",
+      "name": "EssentialsSpawn",
+      "source": {
+        "provider": "local",
+        "path": "jars/EssentialsXSpawn-2.22.0.jar",
+        "version": "2.22.0",
+        "modId": "plugin:EssentialsSpawn"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/EssentialsXSpawn-2.22.0.jar"
+        },
+        {
+          "target": "life",
+          "path": "plugins/EssentialsXSpawn-2.22.0.jar"
+        },
+        {
+          "target": "wild",
+          "path": "plugins/EssentialsXSpawn-2.22.0.jar"
+        }
+      ],
+      "notes": [
+        "직접 넣은 파일이에요. 의존성 검사·업데이트 확인에서 빠지고, 게시하면 이 파일을 저장소에 올려요(재배포가 허락된 파일인지 확인하세요)."
+      ]
+    },
+    {
+      "id": "local:jars/ItemsAdder_5.0.0-beta-9.jar",
+      "name": "ItemsAdder",
+      "source": {
+        "provider": "local",
+        "path": "jars/ItemsAdder_5.0.0-beta-9.jar",
+        "version": "5.0.0-beta-9",
+        "modId": "plugin:ItemsAdder"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/ItemsAdder_5.0.0-beta-9.jar"
+        },
+        {
+          "target": "life",
+          "path": "plugins/ItemsAdder_5.0.0-beta-9.jar"
+        },
+        {
+          "target": "wild",
+          "path": "plugins/ItemsAdder_5.0.0-beta-9.jar"
+        }
+      ],
+      "notes": [
+        "직접 넣은 파일이에요. 의존성 검사·업데이트 확인에서 빠지고, 게시하면 이 파일을 저장소에 올려요(재배포가 허락된 파일인지 확인하세요)."
       ]
     }
   ],
@@ -556,6 +2097,13 @@
     "mods"
   ],
   "publishDir": "publish",
+  "gameOptions": [
+    {
+      "key": "lang",
+      "value": "ko_kr",
+      "enforce": false
+    }
+  ],
   "icon": {
     "kind": "link",
     "url": "https://i.imgur.com/BlBhQ6G.png"
