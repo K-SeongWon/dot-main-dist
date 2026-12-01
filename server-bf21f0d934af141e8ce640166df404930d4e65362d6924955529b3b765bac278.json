@@ -1,0 +1,510 @@
+{
+  "format": "dot.server-manifest",
+  "schemaVersion": 1,
+  "id": "dot-test.lobby",
+  "name": "공사중 · 로비",
+  "version": "1.0",
+  "generator": {
+    "name": "Dot Publisher",
+    "version": "1.0.2"
+  },
+  "minecraft": {
+    "edition": "java",
+    "version": "26.3"
+  },
+  "software": {
+    "name": "paper",
+    "version": "26.3"
+  },
+  "files": [
+    {
+      "path": "plugins/veinminer-paper-2.14.1.jar",
+      "size": 1320121,
+      "hashes": {
+        "sha512": "c980dc8880548ceb50c5b60466b26d7a0647d56d5c2a208c49ab67b315a772dffb86de9adbe97eaeaaa594718c630c0e4096a3179863911c3f1872af422857b3",
+        "sha1": "c063305b13c11ddcded8808cafc9910dbb8dc209"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/br3NnBxO/veinminer-paper-2.14.1.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "OhduvhIc",
+        "versionId": "br3NnBxO"
+      },
+      "meta": {
+        "name": "VeinMiner",
+        "version": "2.14.1",
+        "url": "https://modrinth.com/mod/veinminer"
+      }
+    },
+    {
+      "path": "plugins/voicechat-bukkit-2.6.25.jar",
+      "size": 939410,
+      "hashes": {
+        "sha512": "2d756e38825428e5bcb00b4dd87773bff6d07ffb4c54d33b9f34de46bf517cc1951ffa0ef3732611753f9b1f9e17add3bec1cec5c113a4e903a0fbd10be2fcd6",
+        "sha1": "7e1113545d931e5a188a21d0ef806371f13813ea"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/5OqsnSs7/voicechat-bukkit-2.6.25.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "9eGKb6K1",
+        "versionId": "5OqsnSs7"
+      },
+      "meta": {
+        "name": "Simple Voice Chat",
+        "version": "bukkit-2.6.25",
+        "url": "https://modrinth.com/mod/simple-voice-chat"
+      }
+    },
+    {
+      "path": "plugins/LuckPerms-Bukkit-5.5.71.jar",
+      "size": 1501521,
+      "hashes": {
+        "sha512": "188a91f0a543d23bfda32385fca6db63d61e49c8a422bd452a260bd9cbc6a7d7fe45071199e9fca8f3ce43c2b41ee84fd315bd15464577028ff3951a7d4fab27",
+        "sha1": "fc8bb9919fa77c670b7ed5c284bcb66770ea71fc"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/Vebnzrzj/versions/b0mk8uS6/LuckPerms-Bukkit-5.5.71.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "Vebnzrzj",
+        "versionId": "b0mk8uS6"
+      },
+      "meta": {
+        "name": "LuckPerms",
+        "version": "v5.5.71-bukkit",
+        "url": "https://modrinth.com/mod/luckperms"
+      }
+    },
+    {
+      "path": "plugins/MythicMobs-5.14.0.jar",
+      "size": 21836163,
+      "hashes": {
+        "sha512": "34f17aedf998bde81145bcb8698b1fb5ba0a25b3e0909962376c29883fe3ed1c185671c2ae5f6944f2aa43f1916e7445a0a8a2b3cf1ba1d8704e292082d82ce9",
+        "sha1": "2109b74ae195f242ec018f6085b88f430cfa9fe3"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/NLuc7Jjh/versions/ionz4v5c/MythicMobs-5.14.0.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "NLuc7Jjh",
+        "versionId": "ionz4v5c"
+      },
+      "meta": {
+        "name": "MythicMobs",
+        "version": "5.14.0",
+        "url": "https://modrinth.com/mod/mythicmobs"
+      }
+    },
+    {
+      "path": "plugins/DeluxeMenus-1.14.1-Release.jar",
+      "size": 4076632,
+      "hashes": {
+        "sha256": "d2522781afcadcccd315f8a8070b4a217e6280d63bcf5430be785f9c05ad6297"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/d2522781afcadcccd315f8a8070b4a217e6280d63bcf5430be785f9c05ad6297"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "kKZkPgJ7",
+        "versionId": "PNKQ6RMs"
+      },
+      "x-dot-patch": {
+        "language": "ko_kr",
+        "base": {
+          "url": "https://cdn.modrinth.com/data/kKZkPgJ7/versions/PNKQ6RMs/DeluxeMenus-1.14.1-Release.jar",
+          "size": 4075217,
+          "sha512": "c6f01e85ee5b96bba4e65571db133c45fbf157baec4160ecc83eb9f744cbc914e31079bb70cecd9b64fa329564b2e8c842e43c9976a365a54ccc5eb719ff8b65"
+        }
+      },
+      "meta": {
+        "name": "DeluxeMenus (한국어)",
+        "version": "1.14.1-Release",
+        "url": "https://modrinth.com/mod/deluxemenus"
+      }
+    },
+    {
+      "path": "plugins/FancyNpcs-2.12.1.jar",
+      "size": 6641816,
+      "hashes": {
+        "sha256": "726366101c9e2426edc656302d0704995ec5e780a5c2f944cc360272904790b9"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/726366101c9e2426edc656302d0704995ec5e780a5c2f944cc360272904790b9"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "EeyAn23L",
+        "versionId": "LigxTtVw"
+      },
+      "x-dot-patch": {
+        "language": "ko_kr",
+        "base": {
+          "url": "https://cdn.modrinth.com/data/EeyAn23L/versions/LigxTtVw/FancyNpcs-2.12.1.jar",
+          "size": 6754124,
+          "sha512": "a370600889f7c08058fc0a7ead3549382efa6e17d3f95f7224822921e3899260d51ad6fe0fb3fe36fa4f61903698de27d1e4ce9804e9ee716733b55f5251ea07"
+        }
+      },
+      "meta": {
+        "name": "FancyNpcs (한국어)",
+        "version": "2.12.1",
+        "url": "https://modrinth.com/mod/fancynpcs"
+      }
+    },
+    {
+      "path": "plugins/FancyHolograms-2.12.0.jar",
+      "size": 1219423,
+      "hashes": {
+        "sha512": "93ea248525fa2bf8efcd13456e35833c069a0bea2bdddc1cc6a61b68f00681b91f928443dbe82a974041253a9393eca8203743382063cda56c6fb39259ed4a21",
+        "sha1": "a453a6f0d04f039a63838fc02976a0d63ccba0bf"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/5QNgOj66/versions/dBBdi95S/FancyHolograms-2.12.0.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "5QNgOj66",
+        "versionId": "dBBdi95S"
+      },
+      "meta": {
+        "name": "FancyHolograms",
+        "version": "2.12.0",
+        "url": "https://modrinth.com/mod/fancyholograms"
+      }
+    },
+    {
+      "path": "plugins/ShopGUI-1.7-beta.jar",
+      "size": 12528,
+      "hashes": {
+        "sha512": "39f22a0763b42b705506b8e933d30f572623087f8be28219822d10dd27a8b1070aa35492d422965394c8defc1801173849dc29e40b487fbf44bd0d6bc3e8394b",
+        "sha1": "cc04e27d118615d38c7276024615ebf3defc4174"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/ksC7oQD4/versions/eRpULyeP/ShopGUI-1.7-beta.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "ksC7oQD4",
+        "versionId": "eRpULyeP"
+      },
+      "meta": {
+        "name": "ShopGUI",
+        "version": "1.7-beta",
+        "url": "https://modrinth.com/mod/shopgui_plugin"
+      }
+    },
+    {
+      "path": "plugins/EssentialsX-2.22.0.jar",
+      "size": 4861125,
+      "hashes": {
+        "sha256": "bda4685105977fca2e209820a9f0ad24275bd103390a03236f38e59bfdac58e6"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/bda4685105977fca2e209820a9f0ad24275bd103390a03236f38e59bfdac58e6"
+        }
+      ],
+      "origin": {
+        "provider": "local",
+        "projectId": "plugin:Essentials"
+      },
+      "meta": {
+        "name": "Essentials",
+        "version": "2.22.0"
+      }
+    },
+    {
+      "path": "plugins/EssentialsXChat-2.22.0.jar",
+      "size": 21800,
+      "hashes": {
+        "sha256": "e5b0211f98af1eaba712d9294997639a39209db1fc842394a0923820073ec65a"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/e5b0211f98af1eaba712d9294997639a39209db1fc842394a0923820073ec65a"
+        }
+      ],
+      "origin": {
+        "provider": "local",
+        "projectId": "plugin:EssentialsChat"
+      },
+      "meta": {
+        "name": "EssentialsChat",
+        "version": "2.22.0"
+      }
+    },
+    {
+      "path": "plugins/EssentialsXSpawn-2.22.0.jar",
+      "size": 18661,
+      "hashes": {
+        "sha256": "dd5377c4c921b9b67814209f4f6646ffbb959729003e721ec5e63c47c7c010b8"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/dd5377c4c921b9b67814209f4f6646ffbb959729003e721ec5e63c47c7c010b8"
+        }
+      ],
+      "origin": {
+        "provider": "local",
+        "projectId": "plugin:EssentialsSpawn"
+      },
+      "meta": {
+        "name": "EssentialsSpawn",
+        "version": "2.22.0"
+      }
+    },
+    {
+      "path": "plugins/ItemsAdder_5.0.0-beta-9.jar",
+      "size": 7225180,
+      "hashes": {
+        "sha256": "50a78123dd06df43f1df861ccd15c44f163667c6123200fb67705b2cb581fdf7"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/50a78123dd06df43f1df861ccd15c44f163667c6123200fb67705b2cb581fdf7"
+        }
+      ],
+      "origin": {
+        "provider": "local",
+        "projectId": "plugin:ItemsAdder"
+      },
+      "meta": {
+        "name": "ItemsAdder",
+        "version": "5.0.0-beta-9"
+      }
+    },
+    {
+      "path": "plugins/ProtocolLib-Dev-776.jar",
+      "size": 10603273,
+      "hashes": {
+        "sha256": "ffbd666c3939622001bad1d47e044ad656ec71bccc1b1ccb043c61cd690c8a75"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/ffbd666c3939622001bad1d47e044ad656ec71bccc1b1ccb043c61cd690c8a75"
+        }
+      ],
+      "origin": {
+        "provider": "local",
+        "projectId": "plugin:ProtocolLib"
+      },
+      "meta": {
+        "name": "ProtocolLib",
+        "version": "5.5.0-SNAPSHOT"
+      }
+    },
+    {
+      "path": "plugins/TAB v6.2.1.jar",
+      "size": 8483627,
+      "hashes": {
+        "sha512": "146fff1d94506459b32532d707f11e544da448b7dbfcb16c7a9a4fb91db7be8be272b275f3315e4c2122529a3ac30ccc344654fc013303615679d6a90207b41c",
+        "sha1": "cb772026895bfa856c29a47b6951e1f4910a0aa0"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/gG7VFbG0/versions/HlsRTW5F/TAB%20v6.2.1.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "gG7VFbG0",
+        "versionId": "HlsRTW5F"
+      },
+      "meta": {
+        "name": "TAB",
+        "version": "6.2.1",
+        "url": "https://modrinth.com/mod/tab-was-taken"
+      }
+    },
+    {
+      "path": "plugins/worldedit-bukkit-7.4.6.jar",
+      "size": 7870216,
+      "hashes": {
+        "sha512": "1fe3975132857093f971fed9efc601299bfa76fa7885f52a542fee41e7a0165ca9cb3cbcf5ae244474887d774d650b0db6f8f79aa80f98b245dea44f1c1b4152",
+        "sha1": "4de34cb32f338a7727f0c1cc4a0f7ebff3fcc3a3"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/YFnqiUlL/worldedit-bukkit-7.4.6.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "1u6JkXh5",
+        "versionId": "YFnqiUlL"
+      },
+      "meta": {
+        "name": "WorldEdit",
+        "version": "7.4.6",
+        "url": "https://modrinth.com/mod/worldedit"
+      }
+    },
+    {
+      "path": "plugins/worldguard-bukkit-7.0.21.jar",
+      "size": 1200393,
+      "hashes": {
+        "sha512": "4253b97627f93ea007d91e977c15f5f4a3219865589083fa3b523d8b15a2cfe26d71076c8eb98c0122e7fde618ad3fc44cb986dbd40a222f09678b91a98245c2",
+        "sha1": "a8a3f140c9578ed78a0c8038963d02e79c91d9d7"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/DKY9btbd/versions/fiHLM6oY/worldguard-bukkit-7.0.21.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "DKY9btbd",
+        "versionId": "fiHLM6oY"
+      },
+      "meta": {
+        "name": "WorldGuard",
+        "version": "7.0.21",
+        "url": "https://modrinth.com/mod/worldguard"
+      }
+    },
+    {
+      "path": "plugins/PlaceholderAPI-2.12.3.jar",
+      "size": 1160690,
+      "hashes": {
+        "sha512": "f048d55b633fd816c08e2e4472bd54a75fc4d13534682e6e7745408253d2f393706efdc389d12ca2cf28d4dc035a9afdda3eed9ecde51c7e332831391d9b6479",
+        "sha1": "c8ff2d014f159757b0c978a2f49ba7e56c5df467"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/lKEzGugV/versions/pIvQcXW8/PlaceholderAPI-2.12.3.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "lKEzGugV",
+        "versionId": "pIvQcXW8"
+      },
+      "meta": {
+        "name": "PlaceholderAPI",
+        "version": "2.12.3",
+        "url": "https://modrinth.com/mod/placeholderapi"
+      }
+    },
+    {
+      "path": "plugins/Skript-2.17.1.jar",
+      "size": 5472448,
+      "hashes": {
+        "sha512": "77f51fd4e639003956993b1d801b16d0e9e86572b453ce8aeeee436d1636a0779b013eeee0f22e23fb744c43f1d6bea1a829e676151bf808694161f579501e4f",
+        "sha1": "d55c4692226cbcbd194d45c81c7d8187a018822c"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/xFNYAvMk/versions/md6XoYzV/Skript-2.17.1.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "xFNYAvMk",
+        "versionId": "md6XoYzV"
+      },
+      "meta": {
+        "name": "Skript",
+        "version": "2.17.1",
+        "url": "https://modrinth.com/mod/skript"
+      }
+    },
+    {
+      "path": "plugins/sit-2.0.0.jar",
+      "size": 127744,
+      "hashes": {
+        "sha512": "eb2fe0df4830cca115aaac601fadf06ab0dbdd4aa709981a5ff2cc28206ba486e45f0b0ab407afbd789cbaf4ee208c1103752691394082a006a3a5dd1e04fd9d",
+        "sha1": "b14b68f6dc4277ff055a2311d186bd04cc7fc39c"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/tFLdoQMh/versions/UlPgR7YT/sit-2.0.0.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "tFLdoQMh",
+        "versionId": "UlPgR7YT"
+      },
+      "meta": {
+        "name": "Sit",
+        "version": "2.0",
+        "url": "https://modrinth.com/mod/stairsit"
+      }
+    },
+    {
+      "path": "plugins/ImageFrame-2026.1.5.0.jar",
+      "size": 4762072,
+      "hashes": {
+        "sha512": "e9ee5cea569946767c125397550c7ca5bbcbe0d504832af216ec9d8dea99f532f4af80e0e9a17ee917c7fd78c10292ba3bbe61457947f19d3edf68bbf5f2f4a8",
+        "sha1": "d725eea7810e8b8a8037db95db8b0860e1f539e4"
+      },
+      "sources": [
+        {
+          "url": "https://cdn.modrinth.com/data/lJFOpcEj/versions/dKkWOwRr/ImageFrame-2026.1.5.0.jar"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "lJFOpcEj",
+        "versionId": "dKkWOwRr"
+      },
+      "meta": {
+        "name": "ImageFrame",
+        "version": "2026.1.5",
+        "url": "https://modrinth.com/mod/imageframe"
+      }
+    },
+    {
+      "path": "plugins/GSit-3.8.0.jar",
+      "size": 879734,
+      "hashes": {
+        "sha256": "d678816ad2edf7d5520685e1b93b19922b3de585ab84839f53aad959eb73c694"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/d678816ad2edf7d5520685e1b93b19922b3de585ab84839f53aad959eb73c694"
+        }
+      ],
+      "origin": {
+        "provider": "modrinth",
+        "projectId": "GOHbQGyX",
+        "versionId": "ybfOKLzp"
+      },
+      "x-dot-patch": {
+        "language": "ko_kr",
+        "base": {
+          "url": "https://cdn.modrinth.com/data/GOHbQGyX/versions/ybfOKLzp/GSit-3.8.0.jar",
+          "size": 878711,
+          "sha512": "df3f3e1de5e466071330c7b96ce84508c445bde64470f18660ad1e06b07d13e540acf88495c5b925dfd922c3d18548fa5695936c750636da18cf01d3ee349470"
+        }
+      },
+      "meta": {
+        "name": "GSit (한국어)",
+        "version": "3.8.0",
+        "url": "https://modrinth.com/mod/gsit"
+      }
+    }
+  ]
+}

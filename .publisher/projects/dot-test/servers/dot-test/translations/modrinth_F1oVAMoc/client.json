@@ -1,0 +1,27 @@
+{
+  "units": [
+    {
+      "entry": "assets/simplevoiceanimations/lang/en_us.json",
+      "format": "json",
+      "mode": "pack",
+      "out": "",
+      "permission": false,
+      "strings": {
+        "key.simplevoiceanimations.settings": "Simple Voice Animations 설정",
+        "message.simplevoiceanimations.incompatible": "호환되지 않는 Simple Voice Animations 버전이에요.",
+        "message.simplevoiceanimations.not_set_up": "아직 머리 애니메이션을 설정하지 않았어요. %s 키를 눌러 설정하세요.",
+        "gui.simplevoiceanimations.settings.style": "머리 애니메이션 유형",
+        "gui.simplevoiceanimations.settings.style.none": "없음",
+        "gui.simplevoiceanimations.settings.style.squish": "눌림",
+        "gui.simplevoiceanimations.settings.style.scale_y": "높이 변화",
+        "gui.simplevoiceanimations.settings.style.scale_full": "전체 크기 변화",
+        "gui.simplevoiceanimations.settings.style.split_hinge": "머리 분할 (회전식)",
+        "gui.simplevoiceanimations.settings.style.split_vertical": "머리 분할 (수직식)",
+        "gui.simplevoiceanimations.settings.style.nod": "고개 끄덕이기",
+        "gui.simplevoiceanimations.settings.intensity": "애니메이션 강도: %s%%",
+        "gui.simplevoiceanimations.settings.split_height": "분할 높이",
+        "gui.simplevoiceanimations.settings.split_height.description": "슬라이더를 움직여 머리가 벌어지는 위치를 설정하세요."
+      }
+    }
+  ]
+}

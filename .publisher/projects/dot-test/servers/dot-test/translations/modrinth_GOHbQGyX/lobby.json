@@ -1,0 +1,51 @@
+{
+  "units": [
+    {
+      "entry": "lang/en_us.yml",
+      "format": "yaml",
+      "mode": "patch",
+      "out": "lang/ko_kr.yml",
+      "permission": false,
+      "strings": {
+        "Plugin.plugin-enabled": "[P]&a 플러그인을 활성화했어요.",
+        "Plugin.plugin-link": "[P]&a &6 %Link%&a 연동에 성공했어요!",
+        "Plugin.plugin-update": "[P]&a 새 버전:&6 %NewVersion%&a! 현재 버전:&6 %Version%&a! 최신 버전 다운로드:&6 %Path%",
+        "Plugin.plugin-data": "[P]&c 데이터 저장소에 연결하지 못했어요. 서버 콘솔을 확인해 주세요!",
+        "Plugin.plugin-version": "[P]&c 이 서버 버전에서는 플러그인을 사용할 수 없어요! (&b%Version%&c)",
+        "Plugin.plugin-reload": "[P]&a 플러그인을 다시 불러왔어요.",
+        "Plugin.plugin-disabled": "[P]&a 플러그인을 비활성화했어요.",
+        "Messages.command-permission-error": "[P]&c 이 명령어를 사용할 권한이 없어요!",
+        "Messages.command-sender-error": "[P]&c 이 명령어를 실행할 수 없어요!",
+        "Messages.command-version-error": "[P]&c 오래된 서버 버전이에요! (&b%Version%&c) 이 기능을 사용하려면 서버를 업데이트해 주세요!",
+        "Messages.command-gsit-toggle-on": "[P]&a 클릭으로&6 앉기&a 기능을 활성화했어요.",
+        "Messages.command-gsit-toggle-off": "[P]&a 클릭으로&6 앉기&a 기능을 비활성화했어요.",
+        "Messages.command-gsit-playertoggle-on": "[P]&a 클릭으로&6 플레이어 위에 앉기&a 기능을 활성화했어요.",
+        "Messages.command-gsit-playertoggle-off": "[P]&a 클릭으로&6 플레이어 위에 앉기&a 기능을 비활성화했어요.",
+        "Messages.command-gcrawl-toggle-on": "[P]&a 웅크리기 키를 두 번 눌러&6 기어가기&a 기능을 활성화했어요.",
+        "Messages.command-gcrawl-toggle-off": "[P]&a 웅크리기 키를 두 번 눌러&6 기어가기&a 기능을 비활성화했어요.",
+        "Messages.action-sit-now-error": "[P]&c 지금은 앉을 수 없어요!",
+        "Messages.action-sit-world-error": "[P]&c 이 월드에서는 앉을 수 없어요!",
+        "Messages.action-sit-location-error": "[P]&c 여기서는 앉을 수 없어요!",
+        "Messages.action-sit-safe-error": "[P]&c 여기서 앉을 경우 안전하지 않아요!",
+        "Messages.action-sit-region-error": "[P]&c 이 구역에서는 앉을 수 없어요!",
+        "Messages.action-sit-kick-error": "[P]&c 이미 다른 사람이 여기에 앉아 있어요!",
+        "Messages.action-sit-error": "[P]&c 오류가 발생하여 여기서는 앉을 수 없어요!",
+        "Messages.action-sit-info": "&6<lang:key.sneak>&a 키를 눌러 일어나세요.",
+        "Messages.action-playersit-info": "&6<lang:key.sneak>&a 키를 눌러 일어나세요.",
+        "Messages.action-pose-now-error": "[P]&c 지금은 자세를 취할 수 없어요!",
+        "Messages.action-pose-world-error": "[P]&c 이 월드에서는 자세를 취할 수 없어요!",
+        "Messages.action-pose-location-error": "[P]&c 여기서는 자세를 취할 수 없어요!",
+        "Messages.action-pose-safe-error": "[P]&c 여기서 자세를 취할 경우 안전하지 않아요!",
+        "Messages.action-pose-region-error": "[P]&c 이 구역에서는 자세를 취할 수 없어요!",
+        "Messages.action-pose-kick-error": "[P]&c 이미 다른 사람이 여기에 자세를 취하고 있어요!",
+        "Messages.action-pose-error": "[P]&c 오류가 발생하여 여기서는 자세를 취할 수 없어요!",
+        "Messages.action-pose-info": "&6<lang:key.sneak>&a 키를 눌러 일어나세요.",
+        "Messages.action-crawl-now-error": "[P]&c 지금은 기어갈 수 없어요!",
+        "Messages.action-crawl-world-error": "[P]&c 이 월드에서는 기어갈 수 없어요!",
+        "Messages.action-crawl-region-error": "[P]&c 이 구역에서는 기어갈 수 없어요!",
+        "Messages.action-crawl-info": "&6<lang:key.sneak>&a 키를 눌러 일어나세요.",
+        "Messages.action-blocked-error": "[P]&c 지금은 이 명령어를 실행할 수 없어요!"
+      }
+    }
+  ]
+}

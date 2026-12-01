@@ -2091,6 +2091,1900 @@
       "notes": [
         "직접 넣은 파일이에요. 의존성 검사·업데이트 확인에서 빠지고, 게시하면 이 파일을 저장소에 올려요(재배포가 허락된 파일인지 확인하세요)."
       ]
+    },
+    {
+      "id": "local:jars/ProtocolLib-Dev-776.jar",
+      "name": "ProtocolLib",
+      "source": {
+        "provider": "local",
+        "path": "jars/ProtocolLib-Dev-776.jar",
+        "version": "5.5.0-SNAPSHOT",
+        "modId": "plugin:ProtocolLib"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/ProtocolLib-Dev-776.jar"
+        },
+        {
+          "target": "life",
+          "path": "plugins/ProtocolLib-Dev-776.jar"
+        },
+        {
+          "target": "wild",
+          "path": "plugins/ProtocolLib-Dev-776.jar"
+        }
+      ],
+      "notes": [
+        "직접 넣은 파일이에요. 의존성 검사·업데이트 확인에서 빠지고, 게시하면 이 파일을 저장소에 올려요(재배포가 허락된 파일인지 확인하세요)."
+      ]
+    },
+    {
+      "id": "modrinth:ZeAiFyth",
+      "name": "Hangul 한글",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "ZeAiFyth",
+        "slug": "hangul",
+        "projectType": "mod",
+        "license": "MIT"
+      },
+      "placements": [
+        {
+          "target": "client",
+          "path": "mods/hangul-1.3.0-beta.13-fabric.jar",
+          "file": {
+            "versionId": "sDmbBPqK",
+            "versionNumber": "1.3.0-beta.13-fabric",
+            "loaders": [
+              "fabric",
+              "quilt"
+            ],
+            "url": "https://cdn.modrinth.com/data/ZeAiFyth/versions/sDmbBPqK/hangul-1.3.0-beta.13-fabric.jar",
+            "filename": "hangul-1.3.0-beta.13-fabric.jar",
+            "size": 89487,
+            "sha512": "01a5ece7850691527da73620cfd426b98ce1670c85abe9a767d1e1087fc1f7fc03952ab40d326b61a4a6624fb59d3bec73088f4c74043a5bfce1aa0ab0c97c69",
+            "sha1": "27160f0cd4066b56d2718dedf1bbec78afb2b405",
+            "gameVersions": [
+              "26.3",
+              "26.2",
+              "26.1.2",
+              "26.1.1",
+              "26.1",
+              "26.3-snapshot-1",
+              "26.3-snapshot-2",
+              "26.3-snapshot-3",
+              "26.3-snapshot-4",
+              "26.3-snapshot-5",
+              "26.3-snapshot-6",
+              "26.3-snapshot-7",
+              "26.3-snapshot-8",
+              "26.3-snapshot-9",
+              "26.3-snapshot-10",
+              "26.3-pre-1",
+              "26.3-pre-2",
+              "26.4-snapshot-1",
+              "26.4-snapshot-2",
+              "26.4-snapshot-3",
+              "26.4-snapshot-4",
+              "26.4-snapshot-5",
+              "26.4-snapshot-6",
+              "26.4-snapshot-7",
+              "26.4-snapshot-8",
+              "26.4-snapshot-9",
+              "26.4-snapshot-10",
+              "26.4-pre-1",
+              "26.4-pre-2"
+            ],
+            "versionType": "beta"
+          }
+        }
+      ],
+      "notes": [
+        "1.3.0-beta.13-fabric: 정식(release) 버전이 없어 beta 버전을 골랐어요."
+      ]
+    },
+    {
+      "id": "modrinth:NcUtCpym",
+      "name": "Xaero's World Map",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "NcUtCpym",
+        "slug": "xaeros-world-map",
+        "projectType": "mod",
+        "license": "LicenseRef-All-Rights-Reserved"
+      },
+      "placements": [
+        {
+          "target": "client",
+          "path": "mods/xaeroworldmap-fabric-26.3-1.47.2.jar",
+          "file": {
+            "versionId": "VM8lNSSM",
+            "versionNumber": "fabric-26.3-1.47.2",
+            "loaders": [
+              "fabric",
+              "quilt"
+            ],
+            "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/VM8lNSSM/xaeroworldmap-fabric-26.3-1.47.2.jar",
+            "filename": "xaeroworldmap-fabric-26.3-1.47.2.jar",
+            "size": 1488669,
+            "sha512": "cac3c0fb3121ddebc7f073571dcbce5f1811ca001ea94ef03c1da667e8a3413144f570c4b593f632358eff98fa138631ed7907fd1bd5da7d43c037ea782125fb",
+            "sha1": "1282302b6c92050cfab7c1db45cf3d92d9a331c5",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release",
+            "dependencies": [
+              {
+                "projectId": "P7dR8mSH",
+                "kind": "required"
+              },
+              {
+                "projectId": "gF3BGWvG",
+                "kind": "optional"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "modrinth:1bokaNcj",
+      "name": "Xaero's Minimap",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "1bokaNcj",
+        "slug": "xaeros-minimap",
+        "projectType": "mod",
+        "license": "LicenseRef-All-Rights-Reserved"
+      },
+      "placements": [
+        {
+          "target": "client",
+          "path": "mods/xaerominimap-fabric-26.3-26.6.2.jar",
+          "file": {
+            "versionId": "MfxfgXaO",
+            "versionNumber": "fabric-26.3-26.6.2",
+            "loaders": [
+              "fabric",
+              "quilt"
+            ],
+            "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/MfxfgXaO/xaerominimap-fabric-26.3-26.6.2.jar",
+            "filename": "xaerominimap-fabric-26.3-26.6.2.jar",
+            "size": 2233189,
+            "sha512": "edf57b80cfe0e0fe229728a6babc3b25c364c07a0406bcdb3a21f73fc225b98954c68ff456c7b1af3182c48512f29d47238ddc501dbfd5eaca0a4609fddcc280",
+            "sha1": "9b44e5718f9258ed32283a391e19a1d46464188a",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release",
+            "dependencies": [
+              {
+                "projectId": "P7dR8mSH",
+                "kind": "required"
+              },
+              {
+                "projectId": "gF3BGWvG",
+                "kind": "optional"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "modrinth:MPCX6s5C",
+      "name": "Not Enough Animations",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "MPCX6s5C",
+        "slug": "not-enough-animations",
+        "projectType": "mod",
+        "license": "LicenseRef-tr7zw-Protective-License"
+      },
+      "placements": [
+        {
+          "target": "client",
+          "path": "mods/notenoughanimations-fabric-1.12.7-mc26.3.jar",
+          "file": {
+            "versionId": "bznXVEiI",
+            "versionNumber": "1.12.7",
+            "loaders": [
+              "fabric"
+            ],
+            "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/bznXVEiI/notenoughanimations-fabric-1.12.7-mc26.3.jar",
+            "filename": "notenoughanimations-fabric-1.12.7-mc26.3.jar",
+            "size": 1866974,
+            "sha512": "56983d1591b382e0fc2689f639eab9b92a9c3c27cf5269cdcf0363f43c603698c7efa1f4bd287ec939232c179e44297d8130267500df3099d13e853a5c4bb63d",
+            "sha1": "34c07d208e1b7e35b9723322266eb415fd60f1bf",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release",
+            "dependencies": [
+              {
+                "projectId": "P7dR8mSH",
+                "kind": "required"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "modrinth:zV5r3pPn",
+      "name": "3D Skin Layers",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "zV5r3pPn",
+        "slug": "3dskinlayers",
+        "projectType": "mod",
+        "license": "LicenseRef-tr7zw-Protective-License"
+      },
+      "placements": [
+        {
+          "target": "client",
+          "path": "mods/skinlayers3d-fabric-1.11.4-mc26.3.jar",
+          "file": {
+            "versionId": "gjM2TO0L",
+            "versionNumber": "1.11.4",
+            "loaders": [
+              "fabric"
+            ],
+            "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/gjM2TO0L/skinlayers3d-fabric-1.11.4-mc26.3.jar",
+            "filename": "skinlayers3d-fabric-1.11.4-mc26.3.jar",
+            "size": 1892299,
+            "sha512": "1a93ba9f726f8053e111abbe225f67b85e74bdfb78955711218ef103e670bc2c0f011f5911bf725686b79a1b85cecbb1ba733bf1b2eaa2856e53c4f842680627",
+            "sha1": "1eef5b7a4b931c236c117def1c6b867be0443116",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release",
+            "dependencies": [
+              {
+                "projectId": "P7dR8mSH",
+                "kind": "required"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "modrinth:8BmcQJ2H",
+      "name": "Geckolib",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "8BmcQJ2H",
+        "slug": "geckolib",
+        "projectType": "mod",
+        "license": "MIT"
+      },
+      "placements": [
+        {
+          "target": "client",
+          "path": "mods/geckolib-fabric-26.3-5.5.7.jar",
+          "file": {
+            "versionId": "kSxHvs99",
+            "versionNumber": "5.5.7",
+            "loaders": [
+              "fabric"
+            ],
+            "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/kSxHvs99/geckolib-fabric-26.3-5.5.7.jar",
+            "filename": "geckolib-fabric-26.3-5.5.7.jar",
+            "size": 1191230,
+            "sha512": "c7c89bd6c5f2801ef1575e2e1212202f5a3eff480d73503beff12b1d60dfb751112fccf36e36c243b26b6b492261cef12d8b2c1a92a734bb0b621daa8c158fc5",
+            "sha1": "064ad66ea62bcf3fd0e89a719843b1a06c81925c",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        }
+      ]
+    },
+    {
+      "id": "modrinth:aC3cM3Vq",
+      "name": "Mouse Tweaks",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "aC3cM3Vq",
+        "slug": "mouse-tweaks",
+        "projectType": "mod",
+        "license": "BSD-3-Clause"
+      },
+      "placements": [
+        {
+          "target": "client",
+          "path": "mods/MouseTweaks-fabric-mc26.3-2.31.jar",
+          "file": {
+            "versionId": "LeMuMhLv",
+            "versionNumber": "26.3-2.31-fabric",
+            "loaders": [
+              "fabric"
+            ],
+            "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/LeMuMhLv/MouseTweaks-fabric-mc26.3-2.31.jar",
+            "filename": "MouseTweaks-fabric-mc26.3-2.31.jar",
+            "size": 74569,
+            "sha512": "61c011308b5d1d0b2163473cbbc1ad0f1b3ac873b77e3e9ff67ccb437a946fbe5f34077281ebd2b91647324969d319f6499ac4b319cfcb9ea027bac47a52c081",
+            "sha1": "65c0f5588900e7ade476164ec4915bfab52c129a",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        }
+      ]
+    },
+    {
+      "id": "modrinth:Wb5oqrBJ",
+      "name": "Chat Heads",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "Wb5oqrBJ",
+        "slug": "chat-heads",
+        "projectType": "mod",
+        "license": "MPL-2.0"
+      },
+      "placements": [
+        {
+          "target": "client",
+          "path": "mods/chat_heads-1.3.3-fabric-26.3.jar",
+          "file": {
+            "versionId": "9O2ZSOkh",
+            "versionNumber": "1.3.3",
+            "loaders": [
+              "fabric"
+            ],
+            "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/9O2ZSOkh/chat_heads-1.3.3-fabric-26.3.jar",
+            "filename": "chat_heads-1.3.3-fabric-26.3.jar",
+            "size": 98703,
+            "sha512": "8f6d3c42128ca54252090c5b5c06cf68c98c106b454aaec9dd94aa1ccd499fd2603b44d559f4ee9b8124c1eaf86233ba2290ba2f93d07480fe2e9fe3c534bfb5",
+            "sha1": "7c5267b57d813e6394b848cbdecc34c8cebe73bd",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release",
+            "dependencies": [
+              {
+                "projectId": "9s6osm5g",
+                "kind": "optional"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "modrinth:DnNYdJsx",
+      "name": "Chat Animation [Smooth Chat]",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "DnNYdJsx",
+        "slug": "chatanimation",
+        "projectType": "mod",
+        "license": "MIT"
+      },
+      "placements": [
+        {
+          "target": "client",
+          "path": "mods/chatanimation-fabric-1.3.5+mc26.3.jar",
+          "file": {
+            "versionId": "QZcotIcS",
+            "versionNumber": "1.3.5+fabric-26.3",
+            "loaders": [
+              "fabric",
+              "quilt"
+            ],
+            "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/QZcotIcS/chatanimation-fabric-1.3.5%2Bmc26.3.jar",
+            "filename": "chatanimation-fabric-1.3.5+mc26.3.jar",
+            "size": 433526,
+            "sha512": "ca42cca88fb0939235e3f8838af9109bc58a956f8f6eaaab500e74dfed15597349efaf2d6c998bf05b2eb1b9bdd26fb2706f7a5522ac58bd462c027720da130d",
+            "sha1": "760a2863d27662b8dcfdf844b495c922fa6a4cae",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release",
+            "dependencies": [
+              {
+                "projectId": "mOgUt4GM",
+                "kind": "optional"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "modrinth:8shC1gFX",
+      "name": "BetterF3",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "8shC1gFX",
+        "slug": "betterf3",
+        "projectType": "mod",
+        "license": "MIT"
+      },
+      "placements": [
+        {
+          "target": "client",
+          "path": "mods/BetterF3-20.0.0-Fabric-26.3.jar",
+          "file": {
+            "versionId": "XB7u4eSf",
+            "versionNumber": "20.0.0",
+            "loaders": [
+              "fabric",
+              "quilt"
+            ],
+            "url": "https://cdn.modrinth.com/data/8shC1gFX/versions/XB7u4eSf/BetterF3-20.0.0-Fabric-26.3.jar",
+            "filename": "BetterF3-20.0.0-Fabric-26.3.jar",
+            "size": 719577,
+            "sha512": "1e78531358f690404efe98b26de1024284078596785420a92ff5dba052003064e87537936c006c3c58470ccdc2ed6ae69a65f26ca534366e90d97470f2973118",
+            "sha1": "418b70684cf0e5a48c861216c86ae97949bc39f7",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release",
+            "dependencies": [
+              {
+                "projectId": "9s6osm5g",
+                "kind": "required"
+              },
+              {
+                "projectId": "P7dR8mSH",
+                "kind": "required"
+              },
+              {
+                "projectId": "mOgUt4GM",
+                "kind": "optional"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "modrinth:gG7VFbG0",
+      "name": "TAB",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "gG7VFbG0",
+        "slug": "tab-was-taken",
+        "projectType": "mod",
+        "license": "Apache-2.0"
+      },
+      "placements": [
+        {
+          "target": "proxy",
+          "path": "plugins/TAB v6.2.1.jar",
+          "file": {
+            "versionId": "HlsRTW5F",
+            "versionNumber": "6.2.1",
+            "loaders": [
+              "bukkit",
+              "bungeecord",
+              "fabric",
+              "folia",
+              "forge",
+              "neoforge",
+              "paper",
+              "purpur",
+              "quilt",
+              "spigot",
+              "velocity",
+              "waterfall"
+            ],
+            "url": "https://cdn.modrinth.com/data/gG7VFbG0/versions/HlsRTW5F/TAB%20v6.2.1.jar",
+            "filename": "TAB v6.2.1.jar",
+            "size": 8483627,
+            "sha512": "146fff1d94506459b32532d707f11e544da448b7dbfcb16c7a9a4fb91db7be8be272b275f3315e4c2122529a3ac30ccc344654fc013303615679d6a90207b41c",
+            "sha1": "cb772026895bfa856c29a47b6951e1f4910a0aa0",
+            "gameVersions": [
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "lobby",
+          "path": "plugins/TAB v6.2.1.jar",
+          "file": {
+            "versionId": "HlsRTW5F",
+            "versionNumber": "6.2.1",
+            "loaders": [
+              "bukkit",
+              "bungeecord",
+              "fabric",
+              "folia",
+              "forge",
+              "neoforge",
+              "paper",
+              "purpur",
+              "quilt",
+              "spigot",
+              "velocity",
+              "waterfall"
+            ],
+            "url": "https://cdn.modrinth.com/data/gG7VFbG0/versions/HlsRTW5F/TAB%20v6.2.1.jar",
+            "filename": "TAB v6.2.1.jar",
+            "size": 8483627,
+            "sha512": "146fff1d94506459b32532d707f11e544da448b7dbfcb16c7a9a4fb91db7be8be272b275f3315e4c2122529a3ac30ccc344654fc013303615679d6a90207b41c",
+            "sha1": "cb772026895bfa856c29a47b6951e1f4910a0aa0",
+            "gameVersions": [
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/TAB v6.2.1.jar",
+          "file": {
+            "versionId": "HlsRTW5F",
+            "versionNumber": "6.2.1",
+            "loaders": [
+              "bukkit",
+              "bungeecord",
+              "fabric",
+              "folia",
+              "forge",
+              "neoforge",
+              "paper",
+              "purpur",
+              "quilt",
+              "spigot",
+              "velocity",
+              "waterfall"
+            ],
+            "url": "https://cdn.modrinth.com/data/gG7VFbG0/versions/HlsRTW5F/TAB%20v6.2.1.jar",
+            "filename": "TAB v6.2.1.jar",
+            "size": 8483627,
+            "sha512": "146fff1d94506459b32532d707f11e544da448b7dbfcb16c7a9a4fb91db7be8be272b275f3315e4c2122529a3ac30ccc344654fc013303615679d6a90207b41c",
+            "sha1": "cb772026895bfa856c29a47b6951e1f4910a0aa0",
+            "gameVersions": [
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/TAB v6.2.1.jar",
+          "file": {
+            "versionId": "HlsRTW5F",
+            "versionNumber": "6.2.1",
+            "loaders": [
+              "bukkit",
+              "bungeecord",
+              "fabric",
+              "folia",
+              "forge",
+              "neoforge",
+              "paper",
+              "purpur",
+              "quilt",
+              "spigot",
+              "velocity",
+              "waterfall"
+            ],
+            "url": "https://cdn.modrinth.com/data/gG7VFbG0/versions/HlsRTW5F/TAB%20v6.2.1.jar",
+            "filename": "TAB v6.2.1.jar",
+            "size": 8483627,
+            "sha512": "146fff1d94506459b32532d707f11e544da448b7dbfcb16c7a9a4fb91db7be8be272b275f3315e4c2122529a3ac30ccc344654fc013303615679d6a90207b41c",
+            "sha1": "cb772026895bfa856c29a47b6951e1f4910a0aa0",
+            "gameVersions": [
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요."
+      ]
+    },
+    {
+      "id": "modrinth:1u6JkXh5",
+      "name": "WorldEdit",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "1u6JkXh5",
+        "slug": "worldedit",
+        "projectType": "mod",
+        "license": "GPL-3.0-only"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/worldedit-bukkit-7.4.6.jar",
+          "file": {
+            "versionId": "YFnqiUlL",
+            "versionNumber": "7.4.6",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/YFnqiUlL/worldedit-bukkit-7.4.6.jar",
+            "filename": "worldedit-bukkit-7.4.6.jar",
+            "size": 7870216,
+            "sha512": "1fe3975132857093f971fed9efc601299bfa76fa7885f52a542fee41e7a0165ca9cb3cbcf5ae244474887d774d650b0db6f8f79aa80f98b245dea44f1c1b4152",
+            "sha1": "4de34cb32f338a7727f0c1cc4a0f7ebff3fcc3a3",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/worldedit-bukkit-7.4.6.jar",
+          "file": {
+            "versionId": "YFnqiUlL",
+            "versionNumber": "7.4.6",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/YFnqiUlL/worldedit-bukkit-7.4.6.jar",
+            "filename": "worldedit-bukkit-7.4.6.jar",
+            "size": 7870216,
+            "sha512": "1fe3975132857093f971fed9efc601299bfa76fa7885f52a542fee41e7a0165ca9cb3cbcf5ae244474887d774d650b0db6f8f79aa80f98b245dea44f1c1b4152",
+            "sha1": "4de34cb32f338a7727f0c1cc4a0f7ebff3fcc3a3",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/worldedit-bukkit-7.4.6.jar",
+          "file": {
+            "versionId": "YFnqiUlL",
+            "versionNumber": "7.4.6",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/YFnqiUlL/worldedit-bukkit-7.4.6.jar",
+            "filename": "worldedit-bukkit-7.4.6.jar",
+            "size": 7870216,
+            "sha512": "1fe3975132857093f971fed9efc601299bfa76fa7885f52a542fee41e7a0165ca9cb3cbcf5ae244474887d774d650b0db6f8f79aa80f98b245dea44f1c1b4152",
+            "sha1": "4de34cb32f338a7727f0c1cc4a0f7ebff3fcc3a3",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요."
+      ]
+    },
+    {
+      "id": "modrinth:DKY9btbd",
+      "name": "WorldGuard",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "DKY9btbd",
+        "slug": "worldguard",
+        "projectType": "mod",
+        "license": "LGPL-3.0-only"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/worldguard-bukkit-7.0.21.jar",
+          "file": {
+            "versionId": "fiHLM6oY",
+            "versionNumber": "7.0.21",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/DKY9btbd/versions/fiHLM6oY/worldguard-bukkit-7.0.21.jar",
+            "filename": "worldguard-bukkit-7.0.21.jar",
+            "size": 1200393,
+            "sha512": "4253b97627f93ea007d91e977c15f5f4a3219865589083fa3b523d8b15a2cfe26d71076c8eb98c0122e7fde618ad3fc44cb986dbd40a222f09678b91a98245c2",
+            "sha1": "a8a3f140c9578ed78a0c8038963d02e79c91d9d7",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/worldguard-bukkit-7.0.21.jar",
+          "file": {
+            "versionId": "fiHLM6oY",
+            "versionNumber": "7.0.21",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/DKY9btbd/versions/fiHLM6oY/worldguard-bukkit-7.0.21.jar",
+            "filename": "worldguard-bukkit-7.0.21.jar",
+            "size": 1200393,
+            "sha512": "4253b97627f93ea007d91e977c15f5f4a3219865589083fa3b523d8b15a2cfe26d71076c8eb98c0122e7fde618ad3fc44cb986dbd40a222f09678b91a98245c2",
+            "sha1": "a8a3f140c9578ed78a0c8038963d02e79c91d9d7",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/worldguard-bukkit-7.0.21.jar",
+          "file": {
+            "versionId": "fiHLM6oY",
+            "versionNumber": "7.0.21",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/DKY9btbd/versions/fiHLM6oY/worldguard-bukkit-7.0.21.jar",
+            "filename": "worldguard-bukkit-7.0.21.jar",
+            "size": 1200393,
+            "sha512": "4253b97627f93ea007d91e977c15f5f4a3219865589083fa3b523d8b15a2cfe26d71076c8eb98c0122e7fde618ad3fc44cb986dbd40a222f09678b91a98245c2",
+            "sha1": "a8a3f140c9578ed78a0c8038963d02e79c91d9d7",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요."
+      ]
+    },
+    {
+      "id": "modrinth:lKEzGugV",
+      "name": "PlaceholderAPI",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "lKEzGugV",
+        "slug": "placeholderapi",
+        "projectType": "mod",
+        "license": "GPL-3.0-only"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/PlaceholderAPI-2.12.3.jar",
+          "file": {
+            "versionId": "pIvQcXW8",
+            "versionNumber": "2.12.3",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/lKEzGugV/versions/pIvQcXW8/PlaceholderAPI-2.12.3.jar",
+            "filename": "PlaceholderAPI-2.12.3.jar",
+            "size": 1160690,
+            "sha512": "f048d55b633fd816c08e2e4472bd54a75fc4d13534682e6e7745408253d2f393706efdc389d12ca2cf28d4dc035a9afdda3eed9ecde51c7e332831391d9b6479",
+            "sha1": "c8ff2d014f159757b0c978a2f49ba7e56c5df467",
+            "gameVersions": [
+              "1.10",
+              "1.10.1",
+              "1.10.2",
+              "1.11",
+              "1.11.1",
+              "1.11.2",
+              "1.12",
+              "1.12.1",
+              "1.12.2",
+              "1.13",
+              "1.13.1",
+              "1.13.2",
+              "1.14",
+              "1.14.1",
+              "1.14.2",
+              "1.14.3",
+              "1.14.4",
+              "1.15",
+              "1.15.1",
+              "1.15.2",
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "1.8",
+              "1.8.1",
+              "1.8.2",
+              "1.8.3",
+              "1.8.4",
+              "1.8.5",
+              "1.8.6",
+              "1.8.7",
+              "1.8.8",
+              "1.8.9",
+              "1.9",
+              "1.9.1",
+              "1.9.2",
+              "1.9.3",
+              "1.9.4",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/PlaceholderAPI-2.12.3.jar",
+          "file": {
+            "versionId": "pIvQcXW8",
+            "versionNumber": "2.12.3",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/lKEzGugV/versions/pIvQcXW8/PlaceholderAPI-2.12.3.jar",
+            "filename": "PlaceholderAPI-2.12.3.jar",
+            "size": 1160690,
+            "sha512": "f048d55b633fd816c08e2e4472bd54a75fc4d13534682e6e7745408253d2f393706efdc389d12ca2cf28d4dc035a9afdda3eed9ecde51c7e332831391d9b6479",
+            "sha1": "c8ff2d014f159757b0c978a2f49ba7e56c5df467",
+            "gameVersions": [
+              "1.10",
+              "1.10.1",
+              "1.10.2",
+              "1.11",
+              "1.11.1",
+              "1.11.2",
+              "1.12",
+              "1.12.1",
+              "1.12.2",
+              "1.13",
+              "1.13.1",
+              "1.13.2",
+              "1.14",
+              "1.14.1",
+              "1.14.2",
+              "1.14.3",
+              "1.14.4",
+              "1.15",
+              "1.15.1",
+              "1.15.2",
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "1.8",
+              "1.8.1",
+              "1.8.2",
+              "1.8.3",
+              "1.8.4",
+              "1.8.5",
+              "1.8.6",
+              "1.8.7",
+              "1.8.8",
+              "1.8.9",
+              "1.9",
+              "1.9.1",
+              "1.9.2",
+              "1.9.3",
+              "1.9.4",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/PlaceholderAPI-2.12.3.jar",
+          "file": {
+            "versionId": "pIvQcXW8",
+            "versionNumber": "2.12.3",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/lKEzGugV/versions/pIvQcXW8/PlaceholderAPI-2.12.3.jar",
+            "filename": "PlaceholderAPI-2.12.3.jar",
+            "size": 1160690,
+            "sha512": "f048d55b633fd816c08e2e4472bd54a75fc4d13534682e6e7745408253d2f393706efdc389d12ca2cf28d4dc035a9afdda3eed9ecde51c7e332831391d9b6479",
+            "sha1": "c8ff2d014f159757b0c978a2f49ba7e56c5df467",
+            "gameVersions": [
+              "1.10",
+              "1.10.1",
+              "1.10.2",
+              "1.11",
+              "1.11.1",
+              "1.11.2",
+              "1.12",
+              "1.12.1",
+              "1.12.2",
+              "1.13",
+              "1.13.1",
+              "1.13.2",
+              "1.14",
+              "1.14.1",
+              "1.14.2",
+              "1.14.3",
+              "1.14.4",
+              "1.15",
+              "1.15.1",
+              "1.15.2",
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "1.8",
+              "1.8.1",
+              "1.8.2",
+              "1.8.3",
+              "1.8.4",
+              "1.8.5",
+              "1.8.6",
+              "1.8.7",
+              "1.8.8",
+              "1.8.9",
+              "1.9",
+              "1.9.1",
+              "1.9.2",
+              "1.9.3",
+              "1.9.4",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요."
+      ]
+    },
+    {
+      "id": "modrinth:xFNYAvMk",
+      "name": "Skript",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "xFNYAvMk",
+        "slug": "skript",
+        "projectType": "mod",
+        "license": "GPL-3.0-or-later"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/Skript-2.17.1.jar",
+          "file": {
+            "versionId": "md6XoYzV",
+            "versionNumber": "2.17.1",
+            "loaders": [
+              "paper"
+            ],
+            "url": "https://cdn.modrinth.com/data/xFNYAvMk/versions/md6XoYzV/Skript-2.17.1.jar",
+            "filename": "Skript-2.17.1.jar",
+            "size": 5472448,
+            "sha512": "77f51fd4e639003956993b1d801b16d0e9e86572b453ce8aeeee436d1636a0779b013eeee0f22e23fb744c43f1d6bea1a829e676151bf808694161f579501e4f",
+            "sha1": "d55c4692226cbcbd194d45c81c7d8187a018822c",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/Skript-2.17.1.jar",
+          "file": {
+            "versionId": "md6XoYzV",
+            "versionNumber": "2.17.1",
+            "loaders": [
+              "paper"
+            ],
+            "url": "https://cdn.modrinth.com/data/xFNYAvMk/versions/md6XoYzV/Skript-2.17.1.jar",
+            "filename": "Skript-2.17.1.jar",
+            "size": 5472448,
+            "sha512": "77f51fd4e639003956993b1d801b16d0e9e86572b453ce8aeeee436d1636a0779b013eeee0f22e23fb744c43f1d6bea1a829e676151bf808694161f579501e4f",
+            "sha1": "d55c4692226cbcbd194d45c81c7d8187a018822c",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/Skript-2.17.1.jar",
+          "file": {
+            "versionId": "md6XoYzV",
+            "versionNumber": "2.17.1",
+            "loaders": [
+              "paper"
+            ],
+            "url": "https://cdn.modrinth.com/data/xFNYAvMk/versions/md6XoYzV/Skript-2.17.1.jar",
+            "filename": "Skript-2.17.1.jar",
+            "size": 5472448,
+            "sha512": "77f51fd4e639003956993b1d801b16d0e9e86572b453ce8aeeee436d1636a0779b013eeee0f22e23fb744c43f1d6bea1a829e676151bf808694161f579501e4f",
+            "sha1": "d55c4692226cbcbd194d45c81c7d8187a018822c",
+            "gameVersions": [
+              "1.21.10",
+              "1.21.11",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요."
+      ]
+    },
+    {
+      "id": "modrinth:tFLdoQMh",
+      "name": "Sit",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "tFLdoQMh",
+        "slug": "stairsit",
+        "projectType": "mod",
+        "license": "MIT"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/sit-2.0.0.jar",
+          "file": {
+            "versionId": "UlPgR7YT",
+            "versionNumber": "2.0",
+            "loaders": [
+              "fabric",
+              "folia",
+              "forge",
+              "neoforge",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/tFLdoQMh/versions/UlPgR7YT/sit-2.0.0.jar",
+            "filename": "sit-2.0.0.jar",
+            "size": 127744,
+            "sha512": "eb2fe0df4830cca115aaac601fadf06ab0dbdd4aa709981a5ff2cc28206ba486e45f0b0ab407afbd789cbaf4ee208c1103752691394082a006a3a5dd1e04fd9d",
+            "sha1": "b14b68f6dc4277ff055a2311d186bd04cc7fc39c",
+            "gameVersions": [
+              "26.3",
+              "26.2",
+              "26.1.2",
+              "26.1.1",
+              "26.1",
+              "1.21.11",
+              "1.21.10",
+              "1.21.9",
+              "1.21.8",
+              "1.21.7",
+              "1.21.6",
+              "1.21.5",
+              "1.21.4",
+              "1.21.3",
+              "1.21.2",
+              "1.21.1",
+              "1.21",
+              "1.20.2",
+              "1.20.1",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.20",
+              "1.19.4",
+              "1.19.3",
+              "1.19.2",
+              "1.19.1",
+              "1.19",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.17.1",
+              "1.17",
+              "1.16.5",
+              "1.16.4",
+              "1.16.3",
+              "1.16.1",
+              "1.16",
+              "1.16.2"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/sit-2.0.0.jar",
+          "file": {
+            "versionId": "UlPgR7YT",
+            "versionNumber": "2.0",
+            "loaders": [
+              "fabric",
+              "folia",
+              "forge",
+              "neoforge",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/tFLdoQMh/versions/UlPgR7YT/sit-2.0.0.jar",
+            "filename": "sit-2.0.0.jar",
+            "size": 127744,
+            "sha512": "eb2fe0df4830cca115aaac601fadf06ab0dbdd4aa709981a5ff2cc28206ba486e45f0b0ab407afbd789cbaf4ee208c1103752691394082a006a3a5dd1e04fd9d",
+            "sha1": "b14b68f6dc4277ff055a2311d186bd04cc7fc39c",
+            "gameVersions": [
+              "26.3",
+              "26.2",
+              "26.1.2",
+              "26.1.1",
+              "26.1",
+              "1.21.11",
+              "1.21.10",
+              "1.21.9",
+              "1.21.8",
+              "1.21.7",
+              "1.21.6",
+              "1.21.5",
+              "1.21.4",
+              "1.21.3",
+              "1.21.2",
+              "1.21.1",
+              "1.21",
+              "1.20.2",
+              "1.20.1",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.20",
+              "1.19.4",
+              "1.19.3",
+              "1.19.2",
+              "1.19.1",
+              "1.19",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.17.1",
+              "1.17",
+              "1.16.5",
+              "1.16.4",
+              "1.16.3",
+              "1.16.1",
+              "1.16",
+              "1.16.2"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/sit-2.0.0.jar",
+          "file": {
+            "versionId": "UlPgR7YT",
+            "versionNumber": "2.0",
+            "loaders": [
+              "fabric",
+              "folia",
+              "forge",
+              "neoforge",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/tFLdoQMh/versions/UlPgR7YT/sit-2.0.0.jar",
+            "filename": "sit-2.0.0.jar",
+            "size": 127744,
+            "sha512": "eb2fe0df4830cca115aaac601fadf06ab0dbdd4aa709981a5ff2cc28206ba486e45f0b0ab407afbd789cbaf4ee208c1103752691394082a006a3a5dd1e04fd9d",
+            "sha1": "b14b68f6dc4277ff055a2311d186bd04cc7fc39c",
+            "gameVersions": [
+              "26.3",
+              "26.2",
+              "26.1.2",
+              "26.1.1",
+              "26.1",
+              "1.21.11",
+              "1.21.10",
+              "1.21.9",
+              "1.21.8",
+              "1.21.7",
+              "1.21.6",
+              "1.21.5",
+              "1.21.4",
+              "1.21.3",
+              "1.21.2",
+              "1.21.1",
+              "1.21",
+              "1.20.2",
+              "1.20.1",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.20",
+              "1.19.4",
+              "1.19.3",
+              "1.19.2",
+              "1.19.1",
+              "1.19",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.17.1",
+              "1.17",
+              "1.16.5",
+              "1.16.4",
+              "1.16.3",
+              "1.16.1",
+              "1.16",
+              "1.16.2"
+            ],
+            "versionType": "release"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요."
+      ]
+    },
+    {
+      "id": "modrinth:lJFOpcEj",
+      "name": "ImageFrame",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "lJFOpcEj",
+        "slug": "imageframe",
+        "projectType": "mod",
+        "license": "GPL-3.0-only"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/ImageFrame-2026.1.5.0.jar",
+          "file": {
+            "versionId": "dKkWOwRr",
+            "versionNumber": "2026.1.5",
+            "loaders": [
+              "folia",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/lJFOpcEj/versions/dKkWOwRr/ImageFrame-2026.1.5.0.jar",
+            "filename": "ImageFrame-2026.1.5.0.jar",
+            "size": 4762072,
+            "sha512": "e9ee5cea569946767c125397550c7ca5bbcbe0d504832af216ec9d8dea99f532f4af80e0e9a17ee917c7fd78c10292ba3bbe61457947f19d3edf68bbf5f2f4a8",
+            "sha1": "d725eea7810e8b8a8037db95db8b0860e1f539e4",
+            "gameVersions": [
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release",
+            "dependencies": [
+              {
+                "projectId": "7JSyQd4e",
+                "kind": "optional"
+              }
+            ]
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/ImageFrame-2026.1.5.0.jar",
+          "file": {
+            "versionId": "dKkWOwRr",
+            "versionNumber": "2026.1.5",
+            "loaders": [
+              "folia",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/lJFOpcEj/versions/dKkWOwRr/ImageFrame-2026.1.5.0.jar",
+            "filename": "ImageFrame-2026.1.5.0.jar",
+            "size": 4762072,
+            "sha512": "e9ee5cea569946767c125397550c7ca5bbcbe0d504832af216ec9d8dea99f532f4af80e0e9a17ee917c7fd78c10292ba3bbe61457947f19d3edf68bbf5f2f4a8",
+            "sha1": "d725eea7810e8b8a8037db95db8b0860e1f539e4",
+            "gameVersions": [
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release",
+            "dependencies": [
+              {
+                "projectId": "7JSyQd4e",
+                "kind": "optional"
+              }
+            ]
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/ImageFrame-2026.1.5.0.jar",
+          "file": {
+            "versionId": "dKkWOwRr",
+            "versionNumber": "2026.1.5",
+            "loaders": [
+              "folia",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/lJFOpcEj/versions/dKkWOwRr/ImageFrame-2026.1.5.0.jar",
+            "filename": "ImageFrame-2026.1.5.0.jar",
+            "size": 4762072,
+            "sha512": "e9ee5cea569946767c125397550c7ca5bbcbe0d504832af216ec9d8dea99f532f4af80e0e9a17ee917c7fd78c10292ba3bbe61457947f19d3edf68bbf5f2f4a8",
+            "sha1": "d725eea7810e8b8a8037db95db8b0860e1f539e4",
+            "gameVersions": [
+              "1.16",
+              "1.16.1",
+              "1.16.2",
+              "1.16.3",
+              "1.16.4",
+              "1.16.5",
+              "1.17",
+              "1.17.1",
+              "1.18",
+              "1.18.1",
+              "1.18.2",
+              "1.19",
+              "1.19.1",
+              "1.19.2",
+              "1.19.3",
+              "1.19.4",
+              "1.20",
+              "1.20.1",
+              "1.20.2",
+              "1.20.3",
+              "1.20.4",
+              "1.20.5",
+              "1.20.6",
+              "1.21",
+              "1.21.1",
+              "1.21.10",
+              "1.21.11",
+              "1.21.2",
+              "1.21.3",
+              "1.21.4",
+              "1.21.5",
+              "1.21.6",
+              "1.21.7",
+              "1.21.8",
+              "1.21.9",
+              "26.1",
+              "26.1.1",
+              "26.1.2",
+              "26.2",
+              "26.3"
+            ],
+            "versionType": "release",
+            "dependencies": [
+              {
+                "projectId": "7JSyQd4e",
+                "kind": "optional"
+              }
+            ]
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요."
+      ]
+    },
+    {
+      "id": "modrinth:GOHbQGyX",
+      "name": "GSit",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "GOHbQGyX",
+        "slug": "gsit",
+        "projectType": "mod",
+        "license": "GPL-3.0-only"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/GSit-3.8.0.jar",
+          "file": {
+            "versionId": "ybfOKLzp",
+            "versionNumber": "3.8.0",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/GOHbQGyX/versions/ybfOKLzp/GSit-3.8.0.jar",
+            "filename": "GSit-3.8.0.jar",
+            "size": 878711,
+            "sha512": "df3f3e1de5e466071330c7b96ce84508c445bde64470f18660ad1e06b07d13e540acf88495c5b925dfd922c3d18548fa5695936c750636da18cf01d3ee349470",
+            "sha1": "acc37daeb22ae1f06d8061252d1b1823964c9e46",
+            "gameVersions": [
+              "1.16.5",
+              "1.16.4",
+              "1.16.3",
+              "1.16.2",
+              "1.16.1",
+              "1.16",
+              "26.3",
+              "26.2",
+              "26.1.2",
+              "26.1.1",
+              "26.1",
+              "1.21.11",
+              "1.21.10",
+              "1.21.9",
+              "1.21.8",
+              "1.21.7",
+              "1.21.6",
+              "1.21.5",
+              "1.21.4",
+              "1.21.3",
+              "1.21.2",
+              "1.21.1",
+              "1.21",
+              "1.20.6",
+              "1.20.5",
+              "1.20.4",
+              "1.20.3",
+              "1.20.2",
+              "1.20.1",
+              "1.20",
+              "1.19.4",
+              "1.19.3",
+              "1.19.2",
+              "1.19.1",
+              "1.19",
+              "1.18.2",
+              "1.18.1",
+              "1.18",
+              "1.17.1",
+              "1.17"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "life",
+          "path": "plugins/GSit-3.8.0.jar",
+          "file": {
+            "versionId": "ybfOKLzp",
+            "versionNumber": "3.8.0",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/GOHbQGyX/versions/ybfOKLzp/GSit-3.8.0.jar",
+            "filename": "GSit-3.8.0.jar",
+            "size": 878711,
+            "sha512": "df3f3e1de5e466071330c7b96ce84508c445bde64470f18660ad1e06b07d13e540acf88495c5b925dfd922c3d18548fa5695936c750636da18cf01d3ee349470",
+            "sha1": "acc37daeb22ae1f06d8061252d1b1823964c9e46",
+            "gameVersions": [
+              "1.16.5",
+              "1.16.4",
+              "1.16.3",
+              "1.16.2",
+              "1.16.1",
+              "1.16",
+              "26.3",
+              "26.2",
+              "26.1.2",
+              "26.1.1",
+              "26.1",
+              "1.21.11",
+              "1.21.10",
+              "1.21.9",
+              "1.21.8",
+              "1.21.7",
+              "1.21.6",
+              "1.21.5",
+              "1.21.4",
+              "1.21.3",
+              "1.21.2",
+              "1.21.1",
+              "1.21",
+              "1.20.6",
+              "1.20.5",
+              "1.20.4",
+              "1.20.3",
+              "1.20.2",
+              "1.20.1",
+              "1.20",
+              "1.19.4",
+              "1.19.3",
+              "1.19.2",
+              "1.19.1",
+              "1.19",
+              "1.18.2",
+              "1.18.1",
+              "1.18",
+              "1.17.1",
+              "1.17"
+            ],
+            "versionType": "release"
+          }
+        },
+        {
+          "target": "wild",
+          "path": "plugins/GSit-3.8.0.jar",
+          "file": {
+            "versionId": "ybfOKLzp",
+            "versionNumber": "3.8.0",
+            "loaders": [
+              "bukkit",
+              "folia",
+              "paper",
+              "purpur",
+              "spigot"
+            ],
+            "url": "https://cdn.modrinth.com/data/GOHbQGyX/versions/ybfOKLzp/GSit-3.8.0.jar",
+            "filename": "GSit-3.8.0.jar",
+            "size": 878711,
+            "sha512": "df3f3e1de5e466071330c7b96ce84508c445bde64470f18660ad1e06b07d13e540acf88495c5b925dfd922c3d18548fa5695936c750636da18cf01d3ee349470",
+            "sha1": "acc37daeb22ae1f06d8061252d1b1823964c9e46",
+            "gameVersions": [
+              "1.16.5",
+              "1.16.4",
+              "1.16.3",
+              "1.16.2",
+              "1.16.1",
+              "1.16",
+              "26.3",
+              "26.2",
+              "26.1.2",
+              "26.1.1",
+              "26.1",
+              "1.21.11",
+              "1.21.10",
+              "1.21.9",
+              "1.21.8",
+              "1.21.7",
+              "1.21.6",
+              "1.21.5",
+              "1.21.4",
+              "1.21.3",
+              "1.21.2",
+              "1.21.1",
+              "1.21",
+              "1.20.6",
+              "1.20.5",
+              "1.20.4",
+              "1.20.3",
+              "1.20.2",
+              "1.20.1",
+              "1.20",
+              "1.19.4",
+              "1.19.3",
+              "1.19.2",
+              "1.19.1",
+              "1.19",
+              "1.18.2",
+              "1.18.1",
+              "1.18",
+              "1.17.1",
+              "1.17"
+            ],
+            "versionType": "release"
+          }
+        }
+      ],
+      "notes": [
+        "플러그인을 모든 백엔드 서버에 넣었어요. 필요 없는 서버에서는 빼세요."
+      ]
+    },
+    {
+      "id": "modrinth:F1oVAMoc",
+      "name": "Simple Voice Animations",
+      "source": {
+        "provider": "modrinth",
+        "projectId": "F1oVAMoc",
+        "slug": "simple-voice-animations",
+        "projectType": "mod",
+        "license": "LicenseRef-All-Rights-Reserved"
+      },
+      "placements": [
+        {
+          "target": "client",
+          "path": "mods/simplevoiceanimations-fabric-1.3.1+26.3.jar",
+          "file": {
+            "versionId": "UOevvLgE",
+            "versionNumber": "fabric-1.3.1+26.3",
+            "loaders": [
+              "fabric",
+              "quilt"
+            ],
+            "url": "https://cdn.modrinth.com/data/F1oVAMoc/versions/UOevvLgE/simplevoiceanimations-fabric-1.3.1%2B26.3.jar",
+            "filename": "simplevoiceanimations-fabric-1.3.1+26.3.jar",
+            "size": 579530,
+            "sha512": "66e859b7fab5842b52572cd769b27841953482bf436bfc7aefab606a0fb9e922fca9211be8fce44afa88b1c75379b0518c15ded528aa651dd8e6fdada7db4bb2",
+            "sha1": "e6c04fee885a46d7a8f34a523612fba90d0fed04",
+            "gameVersions": [
+              "26.3"
+            ],
+            "versionType": "alpha",
+            "dependencies": [
+              {
+                "projectId": "9eGKb6K1",
+                "kind": "required"
+              },
+              {
+                "projectId": "mOgUt4GM",
+                "kind": "optional"
+              }
+            ]
+          }
+        }
+      ],
+      "notes": [
+        "fabric-1.3.1+26.3: 정식(release) 버전이 없어 alpha 버전을 골랐어요."
+      ]
     }
   ],
   "clientManaged": [
