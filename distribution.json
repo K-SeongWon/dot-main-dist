@@ -35,10 +35,10 @@
               "name": "프록시",
               "role": "proxy",
               "serverManifest": {
-                "url": "server-5f7f46a2e2faf37a5bcea2164d4c121b3b93b4d4f5d59dff8ffb49ef31656429.json",
-                "size": 3114,
+                "url": "server-8b0987b45b0632d528c5cc5e355a0e47fdc63e332e72e4a2f2474d095faebb7e.json",
+                "size": 3426,
                 "hashes": {
-                  "sha256": "5f7f46a2e2faf37a5bcea2164d4c121b3b93b4d4f5d59dff8ffb49ef31656429"
+                  "sha256": "8b0987b45b0632d528c5cc5e355a0e47fdc63e332e72e4a2f2474d095faebb7e"
                 }
               }
             },
@@ -96,7 +96,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T11:20:03Z",
+  "updatedAt": "2026-12-01T12:13:45Z",
   "generator": {
     "name": "Dot Publisher",
     "version": "1.0.2"
