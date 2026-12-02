@@ -3985,6 +3985,52 @@
       "notes": [
         "fabric-1.3.1+26.3: 정식(release) 버전이 없어 alpha 버전을 골랐어요."
       ]
+    },
+    {
+      "id": "local:jars/DoteuuPortals-Paper-0.1.0.jar",
+      "name": "DoteuuPortals",
+      "source": {
+        "provider": "local",
+        "path": "jars/DoteuuPortals-Paper-0.1.0.jar",
+        "version": "0.1.0",
+        "modId": "plugin:DoteuuPortals"
+      },
+      "placements": [
+        {
+          "target": "lobby",
+          "path": "plugins/DoteuuPortals-Paper-0.1.0.jar"
+        },
+        {
+          "target": "life",
+          "path": "plugins/DoteuuPortals-Paper-0.1.0.jar"
+        },
+        {
+          "target": "wild",
+          "path": "plugins/DoteuuPortals-Paper-0.1.0.jar"
+        }
+      ],
+      "notes": [
+        "직접 넣은 파일이에요. 의존성 검사·업데이트 확인에서 빠지고, 게시하면 이 파일을 저장소에 올려요(재배포가 허락된 파일인지 확인하세요)."
+      ]
+    },
+    {
+      "id": "local:jars/DoteuuPortals-Velocity-0.1.0.jar",
+      "name": "DoteuuPortals",
+      "source": {
+        "provider": "local",
+        "path": "jars/DoteuuPortals-Velocity-0.1.0.jar",
+        "version": "0.1.0",
+        "modId": "velocity:doteuuportals"
+      },
+      "placements": [
+        {
+          "target": "proxy",
+          "path": "plugins/DoteuuPortals-Velocity-0.1.0.jar"
+        }
+      ],
+      "notes": [
+        "직접 넣은 파일이에요. 의존성 검사·업데이트 확인에서 빠지고, 게시하면 이 파일을 저장소에 올려요(재배포가 허락된 파일인지 확인하세요)."
+      ]
     }
   ],
   "clientManaged": [
