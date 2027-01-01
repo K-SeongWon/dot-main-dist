@@ -23,10 +23,10 @@
           "id": "stable",
           "name": "안정",
           "manifest": {
-            "url": "client-adfd32053e24bad82d20cbbaddd7b416e0b7f591f4a465d616e255df55216b5b.json",
+            "url": "client-7fe00857d4c14a9ee74843e15ea37a3271728402dab61639f411fba3803e4970.json",
             "size": 18704,
             "hashes": {
-              "sha256": "adfd32053e24bad82d20cbbaddd7b416e0b7f591f4a465d616e255df55216b5b"
+              "sha256": "7fe00857d4c14a9ee74843e15ea37a3271728402dab61639f411fba3803e4970"
             }
           },
           "targets": [
@@ -35,10 +35,10 @@
               "name": "프록시",
               "role": "proxy",
               "serverManifest": {
-                "url": "server-ecb96389187e0d8ccbf0f7a505a5d08b5bee3e3d57e1fc34913b4db670039d03.json",
+                "url": "server-15d6ae6f7dcd85d6c5ca18c54f1590f3186054b0298643fd6cc3505c79a20e2b.json",
                 "size": 4022,
                 "hashes": {
-                  "sha256": "ecb96389187e0d8ccbf0f7a505a5d08b5bee3e3d57e1fc34913b4db670039d03"
+                  "sha256": "15d6ae6f7dcd85d6c5ca18c54f1590f3186054b0298643fd6cc3505c79a20e2b"
                 }
               }
             },
@@ -47,10 +47,10 @@
               "name": "로비",
               "role": "backend",
               "serverManifest": {
-                "url": "server-48db64bb014a0f092c1328eb3caea04cc628f508a7da20e437fe6a376b642075.json",
+                "url": "server-26c46b843bd0d7a67d19a2410997d7fafe54c9beef2e303d1f2ba905e47c988f.json",
                 "size": 16483,
                 "hashes": {
-                  "sha256": "48db64bb014a0f092c1328eb3caea04cc628f508a7da20e437fe6a376b642075"
+                  "sha256": "26c46b843bd0d7a67d19a2410997d7fafe54c9beef2e303d1f2ba905e47c988f"
                 }
               }
             },
@@ -59,10 +59,10 @@
               "name": "생활",
               "role": "backend",
               "serverManifest": {
-                "url": "server-bc752c484708689c2aae8e5b283c3c2ef480332f3117277d5ad55b0705811e7f.json",
+                "url": "server-33680194cd352ef999c7bac7ca93414f682979d8cb35d9fbbe377edfb1368b25.json",
                 "size": 15547,
                 "hashes": {
-                  "sha256": "bc752c484708689c2aae8e5b283c3c2ef480332f3117277d5ad55b0705811e7f"
+                  "sha256": "33680194cd352ef999c7bac7ca93414f682979d8cb35d9fbbe377edfb1368b25"
                 }
               }
             },
@@ -71,10 +71,10 @@
               "name": "야생",
               "role": "backend",
               "serverManifest": {
-                "url": "server-3889e6d65a3c168bdb462bd75b1cd8adcdd9df2d27fd155489955fd24255fb04.json",
+                "url": "server-dd07a2eb1a814bea81ab001456ec1fd8d6469eb06441c03859259d6cbfb40a52.json",
                 "size": 15547,
                 "hashes": {
-                  "sha256": "3889e6d65a3c168bdb462bd75b1cd8adcdd9df2d27fd155489955fd24255fb04"
+                  "sha256": "dd07a2eb1a814bea81ab001456ec1fd8d6469eb06441c03859259d6cbfb40a52"
                 }
               }
             }
@@ -108,17 +108,17 @@
           "id": "stable",
           "name": "안정",
           "manifest": {
-            "url": "client-f6b28ee91cbc9681f5cdc430656a251e9b047e4c8dfae5c5e3c96f5059767a8d.json",
-            "size": 1016525,
+            "url": "client-6bdbca8576bc6eceb5592f14bb1eaa4f7fe39937ee91938554b10fb790c77895.json",
+            "size": 1016659,
             "hashes": {
-              "sha256": "f6b28ee91cbc9681f5cdc430656a251e9b047e4c8dfae5c5e3c96f5059767a8d"
+              "sha256": "6bdbca8576bc6eceb5592f14bb1eaa4f7fe39937ee91938554b10fb790c77895"
             }
           },
           "serverManifest": {
-            "url": "server-4225019ad6602cd5cf7b7dd5e97f9822b1443a3c7256dc8d9e435e62b0c9b6d5.json",
+            "url": "server-0b1341af0b09edb32d5c4ea4b7c73133e2e4f0ffe5cf7d72cc19e21f77b628a3.json",
             "size": 188581,
             "hashes": {
-              "sha256": "4225019ad6602cd5cf7b7dd5e97f9822b1443a3c7256dc8d9e435e62b0c9b6d5"
+              "sha256": "0b1341af0b09edb32d5c4ea4b7c73133e2e4f0ffe5cf7d72cc19e21f77b628a3"
             }
           }
         }
@@ -126,9 +126,9 @@
       "defaultChannel": "stable"
     }
   ],
-  "updatedAt": "2027-01-01T17:21:37Z",
+  "updatedAt": "2027-01-01T18:25:19Z",
   "generator": {
     "name": "Dot Publisher",
-    "version": "1.5.1"
+    "version": "1.5.2"
   }
 }
