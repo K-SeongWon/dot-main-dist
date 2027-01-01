@@ -23,10 +23,10 @@
           "id": "stable",
           "name": "안정",
           "manifest": {
-            "url": "client-4c10521939d3b74ff5e1358303070ef035ad5e17145c22a21610e251e661fc8d.json",
+            "url": "client-9e5e732d1d28709976c88bc1e9fc1045c27c1d0be7a7dd61ad825041ee793164.json",
             "size": 18704,
             "hashes": {
-              "sha256": "4c10521939d3b74ff5e1358303070ef035ad5e17145c22a21610e251e661fc8d"
+              "sha256": "9e5e732d1d28709976c88bc1e9fc1045c27c1d0be7a7dd61ad825041ee793164"
             }
           },
           "targets": [
@@ -35,10 +35,10 @@
               "name": "프록시",
               "role": "proxy",
               "serverManifest": {
-                "url": "server-50715d30a312328ffb508bdb19e0ef4ae616dc21ab28026ff625820aa7267b96.json",
+                "url": "server-24e81afdda4194f41a8aa615bc0a1ed7a49cf208ce01b19dc506f6c658b77fda.json",
                 "size": 4022,
                 "hashes": {
-                  "sha256": "50715d30a312328ffb508bdb19e0ef4ae616dc21ab28026ff625820aa7267b96"
+                  "sha256": "24e81afdda4194f41a8aa615bc0a1ed7a49cf208ce01b19dc506f6c658b77fda"
                 }
               }
             },
@@ -47,10 +47,10 @@
               "name": "로비",
               "role": "backend",
               "serverManifest": {
-                "url": "server-b6dfcbdfe4f093d8ece5b1ca41b36c9c13dcc592d57023406e490a8b650d9072.json",
+                "url": "server-98fda30d643be9a9e239a6c463630220aad55fa7d4f57209736f5e238e4429fe.json",
                 "size": 16483,
                 "hashes": {
-                  "sha256": "b6dfcbdfe4f093d8ece5b1ca41b36c9c13dcc592d57023406e490a8b650d9072"
+                  "sha256": "98fda30d643be9a9e239a6c463630220aad55fa7d4f57209736f5e238e4429fe"
                 }
               }
             },
@@ -59,10 +59,10 @@
               "name": "생활",
               "role": "backend",
               "serverManifest": {
-                "url": "server-e46529c9aa845036ed67f69a83ab3d9d71c37af488b92e924e26979dc3d15e6f.json",
+                "url": "server-6dcb85f24d53b8da5168a08d79b4aa8719a9739d33f7e505f8ab1452eb0bc30d.json",
                 "size": 15547,
                 "hashes": {
-                  "sha256": "e46529c9aa845036ed67f69a83ab3d9d71c37af488b92e924e26979dc3d15e6f"
+                  "sha256": "6dcb85f24d53b8da5168a08d79b4aa8719a9739d33f7e505f8ab1452eb0bc30d"
                 }
               }
             },
@@ -71,10 +71,10 @@
               "name": "야생",
               "role": "backend",
               "serverManifest": {
-                "url": "server-3e0b8d8b9896f1c096c4623159fd7389208d43a5a6e4abc67390d42b974b50e9.json",
+                "url": "server-efa620a3db2a2c3d81181fd900f9f25b1381a24785e2f868373919bb36672277.json",
                 "size": 15547,
                 "hashes": {
-                  "sha256": "3e0b8d8b9896f1c096c4623159fd7389208d43a5a6e4abc67390d42b974b50e9"
+                  "sha256": "efa620a3db2a2c3d81181fd900f9f25b1381a24785e2f868373919bb36672277"
                 }
               }
             }
@@ -97,7 +97,7 @@
     },
     {
       "id": "cobbleverse",
-      "name": "코블버스",
+      "name": "도트의 코블버스",
       "edition": "java",
       "address": {
         "host": "play.doteuu.com",
@@ -108,17 +108,17 @@
           "id": "stable",
           "name": "안정",
           "manifest": {
-            "url": "client-89078a061799a4bcd6ffc9adeee14eff3d64b4a1733bb406770ed310de8362b8.json",
-            "size": 1014190,
+            "url": "client-3bb7737187e975d10d8a8b8e70b236ae6c9e02d10d4b866f268398558a04ea02.json",
+            "size": 1014210,
             "hashes": {
-              "sha256": "89078a061799a4bcd6ffc9adeee14eff3d64b4a1733bb406770ed310de8362b8"
+              "sha256": "3bb7737187e975d10d8a8b8e70b236ae6c9e02d10d4b866f268398558a04ea02"
             }
           },
           "serverManifest": {
-            "url": "server-3de6cb9dd79aad73d25fea8bf1f93cdc43866736d3032c32384fc3866a6f4329.json",
-            "size": 186400,
+            "url": "server-f1b32655275e59eb4f961f25eb359f22722b5f02aea10e600ff610fc00f3ca88.json",
+            "size": 187868,
             "hashes": {
-              "sha256": "3de6cb9dd79aad73d25fea8bf1f93cdc43866736d3032c32384fc3866a6f4329"
+              "sha256": "f1b32655275e59eb4f961f25eb359f22722b5f02aea10e600ff610fc00f3ca88"
             }
           }
         }
@@ -126,9 +126,9 @@
       "defaultChannel": "stable"
     }
   ],
-  "updatedAt": "2027-01-01T06:10:04Z",
+  "updatedAt": "2027-01-01T10:29:30Z",
   "generator": {
     "name": "Dot Publisher",
-    "version": "1.1.0"
+    "version": "1.4.0"
   }
 }
