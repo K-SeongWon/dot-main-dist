@@ -108,10 +108,10 @@
           "id": "stable",
           "name": "안정",
           "manifest": {
-            "url": "client-9436ec911dcb62325f8d60836402422e84d76fe186095682dcfeebe6f047e2fa.json",
+            "url": "client-147ead81589725f763d50e57dec690445b15dc3c43e9668f74ad9f1620cad542.json",
             "size": 1015843,
             "hashes": {
-              "sha256": "9436ec911dcb62325f8d60836402422e84d76fe186095682dcfeebe6f047e2fa"
+              "sha256": "147ead81589725f763d50e57dec690445b15dc3c43e9668f74ad9f1620cad542"
             }
           },
           "serverManifest": {
@@ -126,7 +126,7 @@
       "defaultChannel": "stable"
     }
   ],
-  "updatedAt": "2027-01-01T12:36:11Z",
+  "updatedAt": "2027-01-01T12:44:10Z",
   "generator": {
     "name": "Dot Publisher",
     "version": "1.4.1"
