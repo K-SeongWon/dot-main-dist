@@ -115,10 +115,10 @@
             }
           },
           "serverManifest": {
-            "url": "server-a87be71c33d9fb34c83401a8842d5642e6277f5d7790412b3ae2cc1a88abae1f.json",
+            "url": "server-4225019ad6602cd5cf7b7dd5e97f9822b1443a3c7256dc8d9e435e62b0c9b6d5.json",
             "size": 188581,
             "hashes": {
-              "sha256": "a87be71c33d9fb34c83401a8842d5642e6277f5d7790412b3ae2cc1a88abae1f"
+              "sha256": "4225019ad6602cd5cf7b7dd5e97f9822b1443a3c7256dc8d9e435e62b0c9b6d5"
             }
           }
         }
@@ -126,7 +126,7 @@
       "defaultChannel": "stable"
     }
   ],
-  "updatedAt": "2027-01-01T16:52:24Z",
+  "updatedAt": "2027-01-01T17:21:37Z",
   "generator": {
     "name": "Dot Publisher",
     "version": "1.5.1"
