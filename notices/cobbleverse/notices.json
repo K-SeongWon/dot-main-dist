@@ -1,0 +1,15 @@
+{
+  "format": "dot.notices",
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "n1798854804",
+      "title": "도트의 코블버스에 오신 것을 환영합니다",
+      "publishedAt": "2027-01-02T10:53:24+09:00",
+      "body": "n1798854804.md",
+      "summary": "처음 하는 일과 조작키, 명령어 안내입니다",
+      "pinned": true,
+      "image": "img-4283e606a2c49f9d.webp"
+    }
+  ]
+}
