@@ -108,17 +108,17 @@
           "id": "stable",
           "name": "안정",
           "manifest": {
-            "url": "client-1d8c5e89f64958b594f50f0b1bd85c7236275c1e7cd5da6538d25c34c8ebc92c.json",
-            "size": 1017255,
+            "url": "client-2a23a556fdef48796c30d92b9a4adb19cd01a112303fd13eb520033d2869b979.json",
+            "size": 1032208,
             "hashes": {
-              "sha256": "1d8c5e89f64958b594f50f0b1bd85c7236275c1e7cd5da6538d25c34c8ebc92c"
+              "sha256": "2a23a556fdef48796c30d92b9a4adb19cd01a112303fd13eb520033d2869b979"
             }
           },
           "serverManifest": {
-            "url": "server-69993af62b6d898a0cb17f9a268ee9f785e9e004f19c13324c1a158fb40d1893.json",
-            "size": 188581,
+            "url": "server-76b2659fe6c132a4dfc99ee9c5ecaa3983fcbfe8f430d1ab32538436dcdf39e0.json",
+            "size": 198637,
             "hashes": {
-              "sha256": "69993af62b6d898a0cb17f9a268ee9f785e9e004f19c13324c1a158fb40d1893"
+              "sha256": "76b2659fe6c132a4dfc99ee9c5ecaa3983fcbfe8f430d1ab32538436dcdf39e0"
             }
           }
         }
@@ -134,38 +134,52 @@
       },
       "banners": [
         {
-          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/2f78dd999fd26ec18e0ee73d38450202b86dc40f3b688662d4b841d54369e6ed",
-          "size": 244918,
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/20d3a44139e8ce464641629a9c06b2856d77e1cd6161d36e7381e12ffad571a2",
+          "size": 218332,
           "hashes": {
-            "sha256": "2f78dd999fd26ec18e0ee73d38450202b86dc40f3b688662d4b841d54369e6ed"
+            "sha256": "20d3a44139e8ce464641629a9c06b2856d77e1cd6161d36e7381e12ffad571a2"
           }
         },
         {
-          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/3617662fdd2e04b567db08d695a9575bac8ed97e1c633995e03bd8ae31314014",
-          "size": 252242,
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/4a3ae2e04d30fec50cbe2bd4cd8bbe363a523f03a545473fc5ce55e57e605282",
+          "size": 244794,
           "hashes": {
-            "sha256": "3617662fdd2e04b567db08d695a9575bac8ed97e1c633995e03bd8ae31314014"
+            "sha256": "4a3ae2e04d30fec50cbe2bd4cd8bbe363a523f03a545473fc5ce55e57e605282"
           }
         },
         {
-          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/aadc41999a93629b63adb0dfe4f7fa7a0d28137fe4109fb85984c04b6fe67de8",
-          "size": 364774,
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/c0ae2b04d9330eafa77bb77c6351415acacb6f4228309ae0d54599b376f60dcc",
+          "size": 186152,
           "hashes": {
-            "sha256": "aadc41999a93629b63adb0dfe4f7fa7a0d28137fe4109fb85984c04b6fe67de8"
+            "sha256": "c0ae2b04d9330eafa77bb77c6351415acacb6f4228309ae0d54599b376f60dcc"
           }
         },
         {
-          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/1dbcc1684a08e4b5ccb80a094b059316d5400e2c2673b026426bd82c801fcbe1",
-          "size": 294404,
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/3047ff4b33d27e583c23f9afc450c31e713bd2f5ad0cc50b8b97a9f998a60d92",
+          "size": 184870,
           "hashes": {
-            "sha256": "1dbcc1684a08e4b5ccb80a094b059316d5400e2c2673b026426bd82c801fcbe1"
+            "sha256": "3047ff4b33d27e583c23f9afc450c31e713bd2f5ad0cc50b8b97a9f998a60d92"
           }
         },
         {
-          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/745ae9cba9a411c7c3ce8c549580fb324bbd987f630d50724c5769fe827f8c2c",
-          "size": 338090,
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/b2111fda9b412e068c30a0edcceb764ced69b509ddc2c42878a809029d409b26",
+          "size": 276840,
           "hashes": {
-            "sha256": "745ae9cba9a411c7c3ce8c549580fb324bbd987f630d50724c5769fe827f8c2c"
+            "sha256": "b2111fda9b412e068c30a0edcceb764ced69b509ddc2c42878a809029d409b26"
+          }
+        },
+        {
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/783d886e27891fb3686f5607b55706f51849100a967693dda6ef49aa55443215",
+          "size": 205922,
+          "hashes": {
+            "sha256": "783d886e27891fb3686f5607b55706f51849100a967693dda6ef49aa55443215"
+          }
+        },
+        {
+          "url": "https://github.com/K-SeongWon/dot-main-dist/releases/download/dot-files/956edc254b0e9177f256b40df3614c8c62a2d4aa493a7cec5570e68c307ce26d",
+          "size": 238218,
+          "hashes": {
+            "sha256": "956edc254b0e9177f256b40df3614c8c62a2d4aa493a7cec5570e68c307ce26d"
           }
         }
       ],
@@ -174,7 +188,7 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T04:01:43Z",
+  "updatedAt": "2027-01-02T06:09:28Z",
   "generator": {
     "name": "Dot Publisher",
     "version": "1.5.4"
