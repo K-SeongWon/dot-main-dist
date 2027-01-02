@@ -108,17 +108,17 @@
           "id": "stable",
           "name": "안정",
           "manifest": {
-            "url": "client-5ddf66be833115e22bde601b9db04d682413eebc9763d8ea56e4da96668aced1.json",
-            "size": 1016659,
+            "url": "client-1d8c5e89f64958b594f50f0b1bd85c7236275c1e7cd5da6538d25c34c8ebc92c.json",
+            "size": 1017255,
             "hashes": {
-              "sha256": "5ddf66be833115e22bde601b9db04d682413eebc9763d8ea56e4da96668aced1"
+              "sha256": "1d8c5e89f64958b594f50f0b1bd85c7236275c1e7cd5da6538d25c34c8ebc92c"
             }
           },
           "serverManifest": {
-            "url": "server-fb07bb75d61a33b0ac72e50b964117be27bb9079882800d005803e02e99ae0a5.json",
+            "url": "server-69993af62b6d898a0cb17f9a268ee9f785e9e004f19c13324c1a158fb40d1893.json",
             "size": 188581,
             "hashes": {
-              "sha256": "fb07bb75d61a33b0ac72e50b964117be27bb9079882800d005803e02e99ae0a5"
+              "sha256": "69993af62b6d898a0cb17f9a268ee9f785e9e004f19c13324c1a158fb40d1893"
             }
           }
         }
@@ -174,7 +174,7 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T02:25:38Z",
+  "updatedAt": "2027-01-02T04:01:43Z",
   "generator": {
     "name": "Dot Publisher",
     "version": "1.5.4"
